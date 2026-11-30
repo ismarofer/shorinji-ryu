@@ -244,7 +244,7 @@ Fin | FIN
 
 @kata chatan-yara-nokon-dai | Chatan Yara nokon dai
 >Versión larga de Chatan Yara nokon. Además de las series de estocadas y de cinco golpes, incluye una secuencia de rodillas con el bo en vertical, volcándolo a izquierda y derecha para parar ataques bajos, y dejar caer el bo para recogerlo y contraatacar.
->Aviso: el texto del manual del que se ha sacado esta versión salta del movimiento 98 al 114, así que faltan los movimientos 99 a 113.
+>Aviso: el manual salta del movimiento 98 al 114; los movimientos 99 a 113 no aparecen ni en el texto ni en las fotos.
 Inicio | Anunciar «Chatan Yara nokon dai».
 1 | Coger el bo en horizontal.
 2 | Parar lentamente morote uke jodan desplazando el pie izquierdo, con el bo en diagonal.
@@ -344,7 +344,7 @@ Inicio | Anunciar «Chatan Yara nokon dai».
 96 | Armar el bo para dar una estocada levantando el pie derecho.
 97 | Dar una estocada jodan derecha.
 98 | Recoger el bo hacia uno mismo como para parar uchi uke chudan.
-99–113 | Estos movimientos no aparecen en el texto del manual del que se ha hecho esta versión.
+99–113 | Estos movimientos no aparecen en el manual.
 114 | De pie, coger el bo en horizontal.
 Fin | FIN
 

@@ -4,6 +4,7 @@
 Fuentes:
   bo-*.txt         katas y bunkai (formato descrito abajo)
   chapters/*.html  capítulos de texto (el orden y los títulos están en CHAPTERS)
+  fotos.json, img/ dibujos de cada movimiento (los genera fotos.py a partir de bo.pdf)
 
 Formato de los .txt:
   @kata <slug> | <nombre>       empieza un kata
@@ -15,7 +16,7 @@ Uso (desde la raíz del repo):  python3 tools/kobudo/build.py
 Reescribe data/k-bo-*.json y data/t-bo-*.json y actualiza las entradas de kobudo en
 data/index.json y data/search.json sin tocar las de karate.
 """
-import glob, html, json, os, re
+import base64, glob, html, json, os, re
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 SRC = os.path.dirname(os.path.abspath(__file__))
@@ -68,12 +69,31 @@ def parse():
     return katas, bunkai
 
 
+def load_imgs():
+    """fotos.json (slug -> modo -> etiqueta -> xref) e img/<xref>.webp, si existen."""
+    p = os.path.join(SRC, 'fotos.json')
+    if not os.path.exists(p):
+        return {}, {}
+    m = json.load(open(p, encoding='utf-8'))
+    cache = {}
+    for f in glob.glob(os.path.join(SRC, 'img', '*.webp')):
+        cache[int(os.path.basename(f)[:-5])] = 'data:image/webp;base64,' + base64.b64encode(open(f, 'rb').read()).decode()
+    return m, cache
+
+
 def plain(h):
     return html.unescape(re.sub(r'<[^>]+>', '', h)).strip()
 
 
 def main():
     katas, bunkai = parse()
+    fotos, imgs = load_imgs()
+    def img(slug, mode, label):
+        x = fotos.get(slug, {}).get(mode, {}).get(label)
+        if x is None and mode == 'b':   # bunkai por parejas: las fotos están en el primer kata
+            for b in bunkai.get(slug, {}).get('slugs', [])[:1]:
+                x = fotos.get(b, {}).get('b', {}).get(label)
+        return imgs.get(x)
     missing = [s for s, _ in ORDER if s not in katas]
     extra = [s for s in katas if s not in dict(ORDER)]
     if missing or extra:
@@ -89,8 +109,8 @@ def main():
         intro = ''.join(f'<p>{p}</p>' for p in k['intro'])
         if b and b['intro']:
             intro += ''.join(f'<p><strong>Bunkai.</strong> {p}</p>' for p in b['intro'])
-        steps = [{'l': l, 't': t, 'd': d[0] if d else None, 'img': None} for l, t, *d in k['steps']]
-        bsteps = [{'l': l, 't': t, 'img': None} for l, t, *_ in (b['steps'] if b else [])]
+        steps = [{'l': l, 't': t, 'd': d[0] if d else None, 'img': img(slug, 'k', l)} for l, t, *d in k['steps']]
+        bsteps = [{'l': l, 't': t, 'img': img(slug, 'b', l)} for l, t, *_ in (b['steps'] if b else [])]
         labels = [s['l'] for s in steps]
         dup = {l for l in labels if labels.count(l) > 1}
         if dup:
