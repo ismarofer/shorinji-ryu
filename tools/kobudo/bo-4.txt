@@ -1,0 +1,217 @@
+@kata sushi-nokon-dai | Sushi nokon dai
+>Versión larga de Sushi nokon. Empieza con la apertura lenta en <em>morote uke jodan</em> que comparten varios katas superiores y desarrolla en varias direcciones las secuencias de esquiva levantando el pie, golpe bajo y estocada.
+Inicio | Anunciar «Sushi nokon dai».
+1 | Coger el bo en horizontal.
+2 | Parar lentamente morote uke jodan desplazando el pie izquierdo, con el bo en diagonal.
+3 | La mano derecha sujeta firmemente el bo; bajar la mano izquierda.
+4 | La mano izquierda vuelve a coger el bo por un extremo.
+5 | Retrasar el pie izquierdo y golpear shomen.
+6 | Avanzar el pie izquierdo a la altura del derecho, de pie, y dar una estocada chudan.
+7 | Desplazar lateralmente el pie izquierdo a kiba dachi y dar una estocada chudan hacia atrás.
+8 | De pie, dar una estocada chudan hacia delante.
+9 | Avanzar el pie izquierdo a sanchin dachi y golpear ura uchi gedan hacia el Noroeste. | Noroeste
+10 | Levantar el pie izquierdo para esquivar un ataque bajo.
+11 | Apoyar el pie en sanchin y golpear ura uchi gedan.
+12 | Avanzar el pie izquierdo a kokutsu y golpear tate uchi chudan hacia el Noroeste.
+13 | Girar hacia el Noreste y parar tate uke chudan. | Noreste
+14 | Golpear shomen.
+15 | Parar uchi uke jodan.
+16 | Dar una estocada jodan.
+17 | Retrasar el pie derecho hacia el Sur en gyaku zenkutsu y parar nagashi uke gedan.
+18 | Avanzar el pie derecho en kokutsu y golpear tate uchi chudan.
+19 | Golpear shomen.
+20 | Parar tate uke jodan.
+21 | Dar una estocada jodan.
+22 | Avanzar el pie izquierdo y golpear ura uchi gedan.
+23 | Levantar el pie izquierdo para esquivar un ataque bajo.
+24 | Apoyar el pie y golpear ura uchi gedan.
+25 | Avanzar el pie derecho y golpear tate uchi gedan.
+26 | Golpear shomen.
+27 | Parar uchi uke jodan.
+28 | Dar una estocada jodan.
+29 | Parar hacia atrás nagashi uke gedan.
+30 | Levantar el pie izquierdo para esquivar un ataque bajo.
+31 | Apoyar el pie golpeando ura gedan izquierdo.
+32 | Avanzar el pie derecho hacia el Noroeste y parar tate uke chudan. | Noroeste
+33 | Golpear shomen.
+34 | Parar tate uke jodan.
+35 | Dar una estocada jodan.
+36 | Parar hacia atrás nagashi uke gedan, hacia el Sureste.
+37 | Levantar el pie izquierdo para esquivar un ataque bajo.
+38 | Apoyar el pie dando una estocada al suelo.
+39 | Avanzar el pie derecho hacia el Sureste y parar tate uke chudan. | Sureste
+40 | Golpear shomen.
+41 | Parar uchi uke jodan.
+42 | Dar una estocada jodan.
+43 | Parar nagashi uke gedan, de cara al Norte. | Norte
+44 | Avanzar el pie derecho hacia el Norte y golpear tate uchi gedan.
+45 | Golpear shomen.
+46 | Parar uchi uke jodan.
+47 | Avanzar el pie izquierdo en kake dachi y dar una estocada jodan.
+48 | Retrasar el pie izquierdo y golpear gyaku age uchi jodan.
+49 | Retrasar el pie derecho dando una estocada hacia atrás, al suelo.
+50 | Retrasar el pie izquierdo a kiba dachi hacia el Oeste y golpear yokomen. KIAI | Oeste
+51 | Girar hacia el Este, de pie, y golpear gyaku yokomen. | Este
+52 | Avanzar el pie izquierdo hacia el Norte y golpear gyaku age uchi jodan. | Norte
+53 | Avanzar el pie derecho y golpear shomen.
+54 | Parar uchi uke jodan.
+55 | Dar una estocada jodan. KIAI
+56 | Coger el bo en horizontal.
+Fin | FIN
+
+@bunkai sushi-nokon-dai
+2 | Ante un ataque shomen: esquivar parando morote uke jodan.
+5 | Responder golpeando shomen.
+7 | Un adversario situado detrás se prepara para golpear shomen: adelantarse dándole una estocada al cuerpo.
+8 | Ante una estocada a la cara: esquivar hacia un lado dando una estocada al cuerpo del adversario.
+9 | Ante una amenaza: golpear al adversario en la rodilla.
+10 | Esquivar el ataque del adversario levantando el pie.
+11 | Responder golpeando ura gedan.
+13 | Un adversario se prepara para atacar: golpearle entre las piernas con el extremo del bo.
+14 | Encadenar un golpe shomen.
+15 | Encadenar un golpe lateral corto a la cabeza.
+16 | Dar una estocada jodan.
+22 | Ante un ataque gedan: parar nagashi uke gedan.
+23 | El adversario encadena una estocada al pie: levantar el pie para esquivarla armando el bo.
+24 | Apoyar el pie golpeándole en la rodilla.
+48 | Golpear gyaku age uchi jodan.
+51 | Golpear gyaku yokomen.
+52 | Ante un ataque shomen: esquivar golpeando al adversario en la muñeca.
+53 | Responder golpeando shomen.
+54 | Encadenar un golpe lateral corto a la cabeza.
+55 | Dar una estocada jodan.
+
+@kata chatan-yara-nokon-sho | Chatan Yara nokon sho
+>Kata de bo atribuido a la línea de Chatan Yara. Se caracteriza por los círculos con el bo para enrollar el arma del adversario, las series de tres estocadas y el golpe giratorio <em>mawashi jodan</em>.
+Inicio | Anunciar «Chatan Yara nokon sho».
+1 | Coger el bo en horizontal.
+2 | Parar lentamente morote uke jodan desplazando lateralmente el pie izquierdo, con el bo en diagonal sobre el hombro derecho.
+3 | La mano derecha sujeta firmemente el bo; bajar la mano izquierda.
+4 | La mano izquierda vuelve a coger el bo por un extremo.
+5 | Retrasar el pie izquierdo y golpear shomen.
+6 | Avanzar el pie izquierdo armando el bo, en kake dachi.
+7 | Avanzar el pie derecho y dar una estocada jodan.
+8 | Retrasar el pie derecho haciendo un círculo con el bo.
+9 | Retrasar el pie izquierdo haciendo un círculo con el bo.
+10 | Avanzar el pie izquierdo en kake dachi y dar una estocada jodan.
+11 | Avanzar el pie derecho y dar una estocada jodan.
+12 | Avanzar el pie izquierdo en kake dachi y dar una estocada jodan.
+13 | Retrasar el pie izquierdo haciendo un círculo con el bo.
+14 | Retrasar el pie derecho haciendo un círculo con el bo.
+15 | Retrasar el pie izquierdo haciendo un círculo con el bo.
+16 | Levantar el pie izquierdo y luego el derecho.
+17 | Girar hacia el Este, de pie, y golpear gyaku yokomen. | Este
+18 | Girar hacia el Oeste golpeando age uchi chudan. | Oeste
+19 | Avanzar el pie derecho y golpear shomen.
+20 | Retrasar el pie derecho y parar tate uke chudan.
+21 | Golpear shomen izquierdo.
+22 | Golpear gyaku age uchi (golpe ascendente).
+23 | Golpear shomen izquierdo.
+24 | Golpear gyaku ura uchi jodan derecho.
+25 | Golpear yokomen izquierdo.
+26 | Armar el bo levantando el pie izquierdo.
+27 | Dar una estocada jodan izquierda.
+28 | Hacer un círculo con el bo en sentido contrario a las agujas del reloj.
+29 | Levantar el pie izquierdo y luego el derecho.
+30 | Girar hacia el Este parando tate uke chudan derecho. | Este
+31 | Golpear shomen derecho.
+32 | Golpear gyaku age uchi chudan izquierdo.
+33 | Golpear shomen derecho.
+34 | Golpear gyaku ura uchi jodan izquierdo.
+35 | Golpear yokomen derecho.
+36 | Armar el bo levantando el pie derecho.
+37 | Dar una estocada jodan derecha.
+38 | Hacer un círculo con el bo.
+39 | Avanzar el pie izquierdo hacia el Norte en gedan kamae. | Norte
+40 | Avanzar el pie derecho haciendo un círculo con el bo.
+41 | Armar el bo levantando el pie derecho.
+42 | Dar una estocada jodan derecha.
+43 | Segundo armado del bo.
+44 | Segunda estocada jodan derecha.
+45 | Tercer armado del bo.
+46 | Tercera estocada jodan derecha.
+47 | Girar hacia el Sur, con la parte trasera del bo sobre el brazo derecho y la delantera en la mano izquierda. | Sur
+48 | Avanzar el pie derecho golpeando shomen.
+49 | Armar el bo hacia atrás.
+50 | Girar hacia el Norte golpeando yoko gedan, con la rodilla izquierda en el suelo. | Norte
+51 | Golpear gyaku yoko gedan.
+52 | Parar lentamente tate uke chudan, con la rodilla izquierda todavía en el suelo.
+53 | Levantarse lentamente, con el bo en el eje del cuerpo y el pie derecho apoyado contra la parte baja del bo.
+54 | Apoyar el pie derecho en el suelo y golpear shomen.
+55 | Golpear gyaku age uchi chudan izquierdo.
+56 | Golpear shomen derecho.
+57 | Golpear gyaku ura uchi jodan izquierdo.
+58 | Golpear yokomen derecho.
+59 | Armar el bo levantando el pie derecho.
+60 | Dar una estocada jodan derecha.
+61 | Hacer un círculo con el bo.
+62 | Retrasar el pie derecho y ponerse en hasso kamae.
+63 | Sin salir de hasso kamae, pasar a gyaku zenkutsu.
+64 | Hacer girar el bo por encima de la cabeza…
+65 | …y golpear mawashi jodan. KIAI
+66 | Parar morote uke gedan.
+67 | Parar morote uke jodan.
+68 | Levantar el pie derecho.
+69 | Apoyar el pie derecho hacia el Noreste, de pie, y golpear gyaku yokomen. | Noreste
+70 | Hacer un pequeño círculo con el extremo del bo, en el sentido de las agujas del reloj.
+71 | Golpear con el extremo trasero del bo cruzando los brazos.
+72 | Golpear gyaku yokomen derecho.
+73 | Levantar el pie izquierdo.
+74 | Girar hacia el Noroeste, de pie, y golpear gyaku yokomen izquierdo. | Noroeste
+75 | Hacer un pequeño círculo con el bo en sentido contrario a las agujas del reloj.
+76 | Golpear con el extremo trasero del bo cruzando los brazos.
+77 | Volver a golpear gyaku yokomen izquierdo.
+78 | Golpear con el extremo trasero del bo cruzando los brazos.
+79 | Girar hacia el Sur golpeando gyaku yokomen izquierdo. | Sur
+80 | Avanzar el pie izquierdo hacia el Norte y golpear gyaku yoko gedan derecho. | Norte
+81 | Golpear gyaku age uchi chudan en kokutsu dachi.
+82 | Saltar para esquivar un ataque a los pies.
+83 | Golpear shomen al caer. KIAI
+84 | Golpear gyaku ura uchi jodan izquierdo.
+85 | Golpear yokomen derecho.
+86 | Armar el bo levantando el pie derecho.
+87 | Dar una estocada jodan derecha.
+88 | Retrasar el pie derecho, de pie, haciendo un círculo con el extremo del bo.
+Fin | FIN
+
+@bunkai chatan-yara-nokon-sho
+2 | Ante un ataque shomen: esquivar parando morote uke jodan.
+5 | Responder golpeando shomen.
+7 | Dar una estocada jodan.
+8a | Empezar a enrollar el bo del adversario.
+8b | Seguir enrollando el bo del adversario.
+8c | Seguir enrollando el bo del adversario.
+8d | Terminar de enrollarlo: el bo del adversario queda desviado fuera del eje de ataque.
+47 | Ante un ataque shomen por detrás: esquivar girándose y golpear al adversario en la muñeca.
+48 | Encadenar un golpe shomen.
+50 | Un adversario situado detrás se prepara para atacar: girarse poniendo una rodilla en el suelo y golpear gedan.
+51 | Encadenar otro golpe gedan.
+53 | Ante un ataque gedan: parar tate uke gedan reforzando la parada con el pie derecho apoyado contra el bo.
+54 | Responder golpeando shomen.
+55 | Encadenar un golpe ascendente jodan.
+56 | Volver a golpear shomen.
+57 | Encadenar golpeando gyaku ura jodan.
+58 | Encadenar yokomen.
+59 | Armar el bo…
+60 | …y dar una estocada jodan.
+61a | Inicio del movimiento circular del bo: golpear gedan a la altura de la rodilla.
+61b | Continuación del movimiento circular: golpear de revés a la cabeza.
+62 | En guardia.
+64a | Golpear mawashi jodan: el adversario consigue esquivar el ataque.
+64b | Seguir girando el bo por encima de la cabeza.
+65 | Volver a golpear al adversario en la cabeza.
+67 | Ante un ataque jodan: parar morote uke jodan.
+68 | El adversario encadena ura uchi gedan: esquivar levantando el pie.
+69 | Apoyar el pie y responder golpeando gyaku yokomen.
+70a | Con un pequeño movimiento circular del bo, golpear al adversario en los ojos.
+70b | Continuar el movimiento circular rascando el cuello del adversario.
+70c | Terminar el movimiento circular rascando de nuevo a la altura de los ojos.
+71 | Golpear de revés jodan con el otro extremo del bo.
+72 | Golpear gyaku yokomen.
+81 | Ante un intento de ataque jodan: neutralizarlo golpeando al adversario en la muñeca con gyaku ura uchi jodan.
+82 | Ante un ataque gedan: saltar para esquivar el golpe.
+83 | Responder golpeando shomen.
+84 | Encadenar golpeando ura uchi jodan.
+85 | Encadenar yokomen.
+86 | El adversario golpea gedan: levantar el pie para esquivar el golpe armando el bo.
+87 | Apoyar el pie dando una estocada jodan.

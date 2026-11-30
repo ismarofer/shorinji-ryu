@@ -1,0 +1,124 @@
+@kata yonegawa-nokon | Yonegawa nokon
+>Kata de bo con giros en las cuatro direcciones. Repite la combinación de esquivar levantando el pie, dar una estocada al suelo y responder <em>shomen</em>, y termina con un salto girando hacia el Norte.
+Inicio | Anunciar «Yonegawa nokon».
+1 | Coger el bo en horizontal.
+2 | Poner el bo en vertical a la derecha del cuerpo.
+3 | Retrasar el pie izquierdo y golpear tate uchi gedan.
+4 | Golpear shomen.
+5 | Dar una estocada hacia atrás, al suelo.
+6 | Golpear ura uchi gedan izquierdo.
+7 | Esquivar levantando el pie izquierdo y armando el bo.
+8 | Apoyar el pie izquierdo en el suelo y golpear ura uchi gedan izquierdo.
+9 | Girar hacia el Este y parar tate uke chudan. | Este
+10 | Levantar el pie derecho y parar nagashi uke gedan.
+11 | Dar una estocada hacia abajo.
+12 | Apoyar el pie derecho en el suelo y golpear shomen.
+13 | Dar una estocada jodan.
+14 | Parar uchi uke jodan.
+15 | Girar hacia el Norte, de pie, y golpear de revés izquierdo jodan. | Norte
+16 | Golpear yokomen.
+17 | Parar tate uke chudan.
+18 | Levantar el pie derecho parando nagashi uke gedan.
+19 | Dar una estocada al suelo.
+20 | Golpear shomen.
+21 | Armar el bo levantando el pie adelantado.
+22 | Apoyar el pie en el suelo y dar una estocada jodan.
+23 | Volver a armar el bo levantando el pie adelantado.
+24 | Segunda estocada jodan.
+25 | Armar el bo por tercera vez levantando el pie adelantado.
+26 | Tercera estocada jodan.
+27 | Parar tate uke chudan.
+28 | Levantar el pie derecho parando nagashi uke gedan.
+29 | Dar una estocada al suelo.
+30 | Apoyar el pie derecho en el suelo y golpear shomen.
+31 | Dar una estocada jodan.
+32 | Uchi uke jodan.
+33 | Girar hacia el Sur y golpear de revés izquierdo jodan. | Sur
+34 | Golpear yokomen derecho.
+35 | Golpear tate uchi gedan.
+36 | Levantar el pie derecho y parar nagashi uke gedan izquierdo.
+37 | Dar una estocada al suelo.
+38 | Apoyar el pie derecho en el suelo y golpear shomen.
+39 | Dar una estocada jodan.
+40 | Parar uchi uke jodan.
+41 | Saltar parando nagashi uke chudan y caer en neko dachi con el pie izquierdo delante.
+42 | Saltar girándose hacia el Norte, caer con la rodilla izquierda en el suelo y golpear yokomen. | Norte
+43 | Golpear gyaku yokomen.
+44 | Levantarse y poner el bo en vertical a la derecha.
+Fin | Volver a coger el bo en horizontal.
+
+@bunkai yonegawa-nokon
+3 | Ante un intento de ataque: golpear al adversario entre las piernas con el extremo del bo.
+4 | Encadenar un golpe shomen.
+5 | Ante una amenaza por detrás: dar una estocada al pie adelantado del adversario.
+6 | Ante un ataque lateral a la rodilla: parar ura uke gedan.
+8 | Responder golpeando ura uchi gedan.
+9 | Ante un ataque lateral a la rodilla: parar tate uke gedan.
+10 | El adversario encadena otro golpe gedan: desviarlo con el otro extremo del bo levantando el pie adelantado.
+11 | Responder con una estocada al pie del adversario.
+12 | Encadenar golpeando shomen.
+13 | Seguir con una estocada jodan.
+14 | Terminar con un golpe corto de revés a la cabeza.
+21 | Ante un ataque al pie: levantar el pie adelantado armando el bo para dar una estocada.
+22 | Apoyar el pie delante y dar una estocada jodan.
+42 | Ante un ataque lateral jodan estando en el suelo: parar soto uke jodan.
+43a | Desviar el bo del adversario con el otro extremo, en un movimiento circular horizontal.
+43b | Continuar el movimiento circular del bo y golpear gyaku yokomen.
+
+@kata tenryu-nokon | Tenryu nokon
+>Kata de bo corto y muy direccional: alterna Norte y Sur, encadena tres estocadas seguidas armando el bo con el pie levantado y termina con un salto y dos golpes bajos.
+Inicio | Anunciar «Tenryu nokon».
+1 | Con la mano izquierda, coger el bo a la altura de los hombros.
+2 | Avanzar el pie izquierdo a sanchin dachi y parar nagashi uke gedan.
+3 | Avanzar el pie derecho, de pie, y golpear shomen.
+4 | Golpear tate uchi gedan.
+5 | Golpear shomen.
+6 | Girar hacia el Sur, de pie, armando el bo por encima de la cabeza. | Sur
+7 | Dar una estocada jodan.
+8 | Avanzar el pie derecho y golpear shomen.
+9 | Golpear tate uchi gedan, igual que el 4.
+10 | Golpear shomen.
+11 | Girar hacia el Norte en neko dachi y armar el bo por encima de la cabeza. | Norte
+12 | Dar una estocada jodan.
+13 | Avanzar el pie derecho, de pie, y golpear shomen.
+14 | Avanzar el pie izquierdo hacia el Noroeste a sanchin dachi y parar nagashi uke gedan. | Noroeste
+15 | Levantar el pie izquierdo armando el bo.
+16 | Apoyar el pie izquierdo en el suelo y dar una estocada al suelo.
+17 | Girar hacia el Sureste y parar tate uke chudan. | Sureste
+18 | Golpear shomen.
+19 | Parar uchi uke jodan.
+20 | Dar una estocada jodan.
+21 | Girar hacia el Norte, de pie, y golpear yokomen. | Norte
+22 | Golpear tate uchi gedan.
+23 | Sin moverse, golpear shomen.
+24a | Armar el bo levantando el pie adelantado.
+24b | Dar una estocada jodan.
+25 | Armar el bo.
+26 | Segunda estocada jodan.
+27 | Armar el bo.
+28 | Tercera estocada jodan.
+29 | Girar hacia el Sur armando el bo por encima de la cabeza. | Sur
+30 | Dar una estocada jodan.
+31 | Saltar girándose hacia el Norte y golpear yoko uchi gedan. | Norte
+32 | Golpear gyaku yoko gedan.
+33 | Golpear yokomen. KIAI
+34 | Levantarse cogiendo el bo en horizontal.
+Fin | FIN
+
+@bunkai tenryu-nokon
+2 | Ante una amenaza: golpear al adversario en la rodilla.
+3 | Encadenar un golpe shomen.
+4 | Golpear al adversario entre las piernas con el extremo del bo.
+5 | Encadenar un golpe shomen.
+6 | Otro adversario situado detrás ataca con un golpe jodan: esquivar girándose con el bo levantado.
+7 | Responder con una estocada al cuello o a la cabeza.
+14 | Ante una amenaza: golpear al adversario en la rodilla.
+15 | El adversario golpea gedan: levantar el pie parando nagashi uke gedan.
+16 | Responder con una estocada al pie del adversario.
+17 | Un adversario situado detrás se prepara para atacar: girarse hacia él golpeándole entre las piernas con el extremo del bo.
+18 | Encadenar un golpe shomen.
+19 | Encadenar un golpe lateral corto a la cabeza.
+20 | Rematar con una estocada jodan.
+31 | Un adversario situado detrás golpea lateralmente a la cabeza: esquivar poniendo una rodilla en el suelo y responder golpeándole en la rodilla.
+32 | Encadenar otro golpe de revés a la rodilla.
+33 | Terminar con otro golpe a la cabeza.

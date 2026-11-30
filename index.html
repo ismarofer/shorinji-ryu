@@ -150,6 +150,9 @@ h1{font-family:var(--f-display);font-weight:800;font-size:clamp(36px,6.5vw,64px)
 .player.wide .stage{aspect-ratio:4/3}
 .stage img{position:absolute;inset:5%;width:90%;height:90%;object-fit:contain;transition:opacity .3s ease;mix-blend-mode:multiply}
 .step img,.card img,.plates img,figure.chart img{mix-blend-mode:multiply}
+.player.noimg{grid-template-columns:minmax(0,1fr)}
+.player.noimg .stage{display:none}
+.dir.inline{position:static;align-self:flex-start}
 .dir{position:absolute;top:10px;right:10px;font-size:12px;font-weight:700;background:var(--sheet);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
 .info{display:flex;flex-direction:column;gap:14px;min-width:0}
 .num{font-family:var(--f-mono);font-size:40px;line-height:1;color:var(--muted)}
@@ -217,6 +220,7 @@ figure.chart img{max-width:100%;height:auto;display:block;margin:0 auto}
       <button class="mi" data-menu="karate" aria-expanded="false" aria-controls="dd">Karate <span class="car">▾</span></button>
       <button class="mi" data-menu="kihon" aria-expanded="false" aria-controls="dd">Kihon <span class="car">▾</span></button>
       <button class="mi" data-menu="kata" aria-expanded="false" aria-controls="dd">Kata <span class="car">▾</span></button>
+      <button class="mi" data-menu="kobudo" aria-expanded="false" aria-controls="dd">Kobudo <span class="car">▾</span></button>
     </nav>
     <span class="spacer"></span>
     <div class="searchbox" role="search">
@@ -252,6 +256,14 @@ const BR={
   naha:{name:'Naha-te',d:'Katas de la rama de Naha, de donde sale el Goju ryu: Sanchin, Tensho, Saifa, Seipa, Sanseiru y compañía.'}
 };
 const KIHON=()=>IDX.chapters.filter(c=>c.group==='tec');
+/* Kobudo: katas de arma en IDX.kobudo (orden del programa de grados) y capítulos del grupo 'kob' */
+const KOB=()=>IDX.kobudo||[];
+const KOBCH=()=>IDX.chapters.filter(c=>c.group==='kob');
+const KOBB={kyu:'Katas de kyu',dan:'Katas de dan'};
+const kobIn=g=>KOB().filter(k=>k.weapon==='bo'&&(g==='kyu')===/kyu/.test(k.grade));
+const allKatas=()=>IDX.katas.concat(KOB());
+const isKob=k=>!!k&&!!k.weapon;
+const famName=k=>isKob(k)?'Kobudo · '+k.weapon[0].toUpperCase()+k.weapon.slice(1):(BR[k.branch]||{name:''}).name;
 const REF=()=>IDX.chapters.filter(c=>['lexico','grados','escuelas'].includes(c.id));
 const TEO=()=>IDX.chapters.filter(c=>c.group==='gen'&&!['lexico','grados'].includes(c.id));
 const inBranch=b=>IDX.katas.filter(k=>k.branch===b).sort((x,y)=>x.name.localeCompare(y.name,'es'));
@@ -272,7 +284,7 @@ const chLi=(l,hc)=>l.map(c=>`<li><a href="#t-${c.id}"${hc===c.id?' aria-current=
 const kaLi=(b,hk)=>inBranch(b).map(k=>`<li><a href="#k-${k.slug}"${hk===k.slug?' aria-current="page"':''}>${esc(k.name)}<span class="c">${k.n}</span></a></li>`).join('');
 function markNav(){
   const hk=hereKata(), hc=hereCh();
-  const sec=hk?'kata':hc?(KIHON().some(c=>c.id===hc)?'kihon':'karate'):null;
+  const sec=hk?(hk.startsWith('bo-')?'kobudo':'kata'):hc?(KIHON().some(c=>c.id===hc)?'kihon':KOBCH().some(c=>c.id===hc)?'kobudo':'karate'):null;
   document.querySelectorAll('.mi').forEach(b=>b.classList.toggle('here',b.dataset.menu===sec));
 }
 function showMenu(id){
@@ -283,6 +295,11 @@ function showMenu(id){
   if(id==='karate')h=`<div class="pin"><h3>Karate</h3><p class="d">Qué es el karate, su espíritu y su teoría, junto con el vocabulario y los materiales de referencia.</p>
     <div class="cols"><div><h4>Teoría y espíritu</h4><ul class="links">${chLi(TEO(),hc)}</ul></div><div><h4>Vocabulario y referencia</h4><ul class="links">${chLi(REF(),hc)}</ul></div></div></div>`;
   else if(id==='kihon')h=`<div class="pin"><h3>Kihon</h3><p class="d">Técnica básica: saludo, posiciones, defensas, ataques y kumite básico.</p><ul class="links">${chLi(KIHON(),hc)}</ul></div>`;
+  else if(id==='kobudo'){
+    const kl=g=>kobIn(g).map(k=>`<li><a href="#k-${k.slug}"${hk===k.slug?' aria-current="page"':''}>${esc(k.name)}<span class="c">${esc(k.grade)}</span></a></li>`).join('');
+    h=`<div class="pin"><h3>Kobudo · Bo</h3><p class="d">El bo, bastón largo de unos 1,80 m: técnica básica y ${kobIn('kyu').length+kobIn('dan').length} katas en el orden del programa de grados. Esta parte aún no tiene dibujos.</p>
+    <div class="cols"><div><h4>Técnica</h4><ul class="links">${chLi(KOBCH(),hc)}</ul></div><div><h4>${KOBB.kyu}</h4><ul class="links">${kl('kyu')}</ul></div><div><h4>${KOBB.dan}</h4><ul class="links">${kl('dan')}</ul></div></div></div>`;
+  }
   else h=`<div class="pin"><h3>Kata</h3><p class="d">${IDX.katas.length} katas agrupados por escuela.</p>
     <div class="cols">${BRS.map(b=>`<div><h4>${BR[b].name} · ${inBranch(b).length}</h4><ul class="links">${kaLi(b,hk)}</ul></div>`).join('')}</div></div>`;
   $('dd').innerHTML=h; $('dd').hidden=false;
@@ -293,13 +310,15 @@ function drawerHTML(){
   const hk=hereKata(), hc=hereCh();
   const ul=x=>`<ul>${x}</ul>`;
   const od=(open,t,body)=>`<details${open?' open':''}><summary>${t}</summary>${body}</details>`;
-  const hkk=hk&&IDX.katas.find(x=>x.slug===hk);
+  const hkk=hk&&IDX.katas.find(x=>x.slug===hk), hkb=hk&&KOB().find(x=>x.slug===hk);
+  const kbLi=g=>kobIn(g).map(k=>`<li><a href="#k-${k.slug}"${hk===k.slug?' aria-current="page"':''}>${esc(k.name)}<span class="c">${esc(k.grade)}</span></a></li>`).join('');
   const inL=l=>!!hc&&l.some(c=>c.id===hc);
   return `<div class="dh"><b>Shorinji-Ryu</b><button class="icon" id="dclose" aria-label="Cerrar menú"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
    <ul><li><a href="#inicio"${cur_()==='inicio'||!cur_()?' aria-current="page"':''}>Inicio</a></li></ul>
    ${od(inL(TEO())||inL(REF()),'Karate',`<h4>Teoría y espíritu</h4>${ul(chLi(TEO(),hc))}<h4>Vocabulario y referencia</h4>${ul(chLi(REF(),hc))}`)}
    ${od(inL(KIHON()),'Kihon',ul(chLi(KIHON(),hc)))}
-   ${od(!!hkk,'Kata',BRS.map(b=>od(hkk&&hkk.branch===b,`${BR[b].name} <span class="c">${inBranch(b).length}</span>`,ul(kaLi(b,hk)))).join(''))}`;
+   ${od(!!hkk,'Kata',BRS.map(b=>od(hkk&&hkk.branch===b,`${BR[b].name} <span class="c">${inBranch(b).length}</span>`,ul(kaLi(b,hk)))).join(''))}
+   ${od(!!hkb||inL(KOBCH()),'Kobudo',`<h4>Bo · técnica</h4>${ul(chLi(KOBCH(),hc))}<h4>Bo · ${KOBB.kyu.toLowerCase()}</h4>${ul(kbLi('kyu'))}<h4>Bo · ${KOBB.dan.toLowerCase()}</h4>${ul(kbLi('dan'))}`)}`;
 }
 function openDrawer(){
   closeAll(); $('drawer').innerHTML=drawerHTML(); $('drawer').hidden=false; $('scrim').hidden=false;
@@ -341,8 +360,8 @@ function runSearch(){
   const all=s=>toks.every(t=>s.includes(t));
   closeDrawer(); if(openMenu){openMenu=null;$('dd').hidden=true;document.querySelectorAll('.mi').forEach(b=>b.setAttribute('aria-expanded','false'))}
   let h='';
-  const ks=IDX.katas.filter(k=>all(norm(k.name))).slice(0,10);
-  if(ks.length)h+=`<div class="res-sec"><h4>Katas</h4>${ks.map(k=>`<a href="#k-${k.slug}"><b class="k">${hl(k.name,toks)}</b><small>${BR[k.branch].name} · ${k.n} movimientos${k.nb?' · con bunkai':''}</small></a>`).join('')}</div>`;
+  const ks=allKatas().filter(k=>all(norm(k.name))||(isKob(k)&&all(norm(k.name+' '+k.weapon+' kobudo')))).slice(0,10);
+  if(ks.length)h+=`<div class="res-sec"><h4>Katas</h4>${ks.map(k=>`<a href="#k-${k.slug}"><b class="k">${hl(k.name,toks)}</b><small>${famName(k)} · ${k.n} movimientos${k.nb?' · con bunkai':''}</small></a>`).join('')}</div>`;
   const cs=IDX.chapters.filter(c=>all(norm(c.title))).slice(0,8);
   if(cs.length)h+=`<div class="res-sec"><h4>Capítulos</h4>${cs.map(c=>`<a href="#t-${c.id}">${hl(c.title,toks)}</a>`).join('')}</div>`;
   if(!SEARCH){h+=`<p class="empty">Cargando el índice de movimientos y vocabulario…</p>`;loadSearch()}
@@ -353,7 +372,7 @@ function runSearch(){
     if(ct.length)h+=`<div class="res-sec"><h4>En los textos y el vocabulario</h4>${ct.map(r=>`<a href="#t-${r[0]}" data-q="${esc(raw)}">${hl(snippet(r[1],toks),toks)}<small>${esc(title(r[0]))}</small></a>`).join('')}</div>`;
     const mv=[]; let total=0;
     for(let i=0;i<SEARCH.k.length;i++){if(all(SEARCH.nk[i])){total++;if(mv.length<18)mv.push(SEARCH.k[i])}}
-    const kn=slug=>(IDX.katas.find(k=>k.slug===slug)||{}).name||slug;
+    const kn=slug=>(allKatas().find(k=>k.slug===slug)||{}).name||slug;
     if(mv.length)h+=`<div class="res-sec"><h4>Movimientos${total>mv.length?` (${mv.length} de ${total})`:''}</h4>${mv.map(r=>`<a href="#${r[1]==='b'?'b':'k'}-${r[0]}/${encodeURIComponent(r[2])}">${hl(r[3],toks)}<small>${esc(kn(r[0]))} · ${r[1]==='b'?'bunkai, paso':'movimiento'} ${esc(r[2])}</small></a>`).join('')}</div>`;
   }
   if(!h)h=`<p class="empty">Nada coincide con «${esc(raw)}». Prueba con otra palabra (por ejemplo <em>mae geri</em>, <em>zenkutsu</em>, <em>Pinan</em>).</p>`;
@@ -381,7 +400,7 @@ function home(){
   <div class="searchbox" role="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
   <input id="hq" type="search" placeholder="Buscar kata, técnica, término…" aria-label="Buscar" autocomplete="off" spellcheck="false" autofocus></div>
   <div class="res" id="hres" hidden aria-live="polite"></div></div>
-  <p class="note" style="margin-left:auto;margin-right:auto">Material de estudio privado basado en los manuales de Jean Chalamon (Butoku-kai Europe). Los dibujos se generan a partir de las fotografías originales, sin fondo y con las caras borradas; siguen siendo una obra derivada del libro.</p>`;
+  <p class="note" style="margin-left:auto;margin-right:auto">Material de estudio privado basado en los manuales de Jean Chalamon (Butoku-kai Europe); la sección de kobudo sigue su manual de bo (2004) y todavía no tiene dibujos. Los dibujos se generan a partir de las fotografías originales, sin fondo y con las caras borradas; siguen siendo una obra derivada del libro.</p>`;
   wireSearch($('hq')); $('hres').addEventListener('click',onRes);
 }
 
@@ -395,44 +414,47 @@ async function kataView(slug,mode,label){
   const k=await getJSON('k-'+slug); KATA=k; MODE=mode; S=mode==='bunkai'?k.bunkai:k.steps; if(!S.length&&mode==='bunkai'){S=k.steps;MODE='kata'}
   const wide=MODE==='bunkai';
   const nb=k.bunkai.length;
-  const meta=IDX.katas.find(x=>x.slug===slug)||{};
-  const brn=BR[meta.branch]||{name:''};
-  const chips=[`<a href="#inicio" onclick="event.preventDefault();showMenu('kata')">${brn.name}</a>`,`${k.steps.filter(s=>s.l!=='Fin').length} movimientos`,nb?`${nb} fotos de bunkai`:'sin bunkai'];
+  const meta=allKatas().find(x=>x.slug===slug)||{};
+  const kob=isKob(meta), noimg=!S.some(s=>s.img);
+  const brn={name:famName(meta)};
+  const chips=[`<a href="#inicio" onclick="event.preventDefault();showMenu('${kob?'kobudo':'kata'}')">${brn.name}</a>`,`${k.n??k.steps.filter(s=>s.l!=='Fin').length} movimientos`,nb?`${nb} ${kob?'pasos':'fotos'} de bunkai`:'sin bunkai'];
+  if(kob)chips.push(esc(meta.grade));
   $('main').innerHTML=`<div class="eyebrow">${esc(k.eyebrow)}</div><h1>${esc(k.name)}</h1>
    ${k.intro?`<div class="intro" id="intro">${k.intro}</div><button class="more" id="more" hidden>Leer más</button>`:''}
    <div class="chips">${chips.map(c=>`<span class="chip">${c}</span>`).join('')}</div>
    <div class="tabs" role="tablist"><a href="#k-${slug}" ${MODE==='kata'?'aria-current="page"':''}>Kata</a>${nb?`<a href="#b-${slug}" ${MODE==='bunkai'?'aria-current="page"':''}>Bunkai</a>`:''}</div>
-   <section class="player${wide?' wide':''}" aria-label="Reproductor">
+   <section class="player${wide?' wide':''}${noimg?' noimg':''}" aria-label="Reproductor">
      <div class="stage" id="stage"><img id="imgA" alt=""><img id="imgB" alt="" style="opacity:0"><span class="dir" id="dir" hidden></span></div>
-     <div class="info"><div class="num" id="num"></div><p class="cap" id="cap" aria-live="polite"></p>
+     <div class="info">${noimg?'<span class="dir inline" id="dir2" hidden></span>':''}<div class="num" id="num"></div><p class="cap" id="cap" aria-live="polite"></p>
        <div class="controls"><button class="b" id="prev" aria-label="Anterior">◀</button><button class="b primary" id="play">Reproducir</button><button class="b" id="next" aria-label="Siguiente">▶</button><input id="slider" type="range" min="0" max="${S.length-1}" value="0" aria-label="Elegir movimiento"></div>
      </div>
    </section>
-   <h2>${MODE==='bunkai'?'Todas las fotos del bunkai':'Todos los movimientos'}</h2>
+   <h2>${MODE==='bunkai'?(noimg?'Todos los pasos del bunkai':'Todas las fotos del bunkai'):'Todos los movimientos'}</h2>
    <p class="sub">Pulsa un ${MODE==='bunkai'?'paso':'movimiento'} para verlo arriba. También puedes usar las flechas ← → del teclado.</p>
    <div class="grid${wide?' wide':''}" id="grid">${S.map((s,i)=>`<button class="step" data-i="${i}"><span class="n">${esc(s.l)}</span>${s.img?`<img loading="lazy" src="${s.img}" alt="">`:''}<p>${capHTML(s.t)}</p></button>`).join('')}</div>`;
   const intro=$('intro');
   if(intro&&intro.scrollHeight>220){intro.classList.add('clamped');$('more').hidden=false;$('more').onclick=()=>{intro.classList.remove('clamped');$('more').hidden=true}}
   front='imgA'; go(0);
-  const sib=inBranch(meta.branch), si=sib.findIndex(x=>x.slug===slug);
+  const sib=kob?KOB().filter(x=>x.weapon===meta.weapon):inBranch(meta.branch), si=sib.findIndex(x=>x.slug===slug);
   if(sib.length>1){
     const pv=sib[si-1], nx=sib[si+1];
     $('main').insertAdjacentHTML('beforeend',`<div class="pager"><span>${pv?`← <a href="#k-${pv.slug}">${esc(pv.name)}</a>`:''}</span><span style="color:var(--muted)">${brn.name}</span><span>${nx?`<a href="#k-${nx.slug}">${esc(nx.name)}</a> →`:''}</span></div>`);
   }
-  if(label!=null){const j=S.findIndex(s=>s.l===label);if(j>=0){go(j);setTimeout(()=>$('stage').scrollIntoView({behavior:'smooth',block:'center'}),60)}}
-  $('grid').onclick=e=>{const b=e.target.closest('.step');if(b){stop();go(+b.dataset.i);$('stage').scrollIntoView({behavior:'smooth',block:'center'})}};
+  if(label!=null){const j=S.findIndex(s=>s.l===label);if(j>=0){go(j);setTimeout(toPlayer,60)}}
+  $('grid').onclick=e=>{const b=e.target.closest('.step');if(b){stop();go(+b.dataset.i);toPlayer()}};
   $('cap').onclick=e=>{const b=e.target.closest('.ref');if(b){stop();const j=S.findIndex(s=>s.l===b.dataset.to);if(j>=0)go(j)}};
   $('play').onclick=()=>{if(timer){stop();return} if(cur>=S.length-1)go(0); $('play').textContent='Pausa';
-    timer=setInterval(()=>{if(cur>=S.length-1){stop();return}go(cur+1)},MODE==='bunkai'?2600:1600)};
+    timer=setInterval(()=>{if(cur>=S.length-1){stop();return}go(cur+1)},MODE==='bunkai'||noimg?2600:1600)};
   $('prev').onclick=()=>{stop();go(cur-1)}; $('next').onclick=()=>{stop();go(cur+1)};
   $('slider').oninput=e=>{stop();go(+e.target.value)};
 }
+const toPlayer=()=>document.querySelector('.player')?.scrollIntoView({behavior:'smooth',block:'center'});
 function go(i){
   if(!S.length)return;
   i=Math.max(0,Math.min(S.length-1,i)); cur=i; const s=S[i];
   $('num').innerHTML=`<b>${esc(s.l)}</b> / ${S.length}`;
   $('cap').innerHTML=capHTML(s.t,MODE==='kata');
-  const d=$('dir'); d.hidden=!s.d; if(s.d)d.textContent='Mira al '+s.d;
+  for(const d of [$('dir'),$('dir2')]){if(!d)continue; d.hidden=!s.d; if(s.d)d.textContent='Mira al '+s.d}
   $('slider').value=i;
   document.querySelectorAll('.step').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));
   const back=front==='imgA'?'imgB':'imgA';
@@ -448,8 +470,8 @@ document.addEventListener('keydown',e=>{if(!$('slider')||e.target.tagName==='INP
 async function chapterView(id){
   stop();
   const c=await getJSON('t-'+id);
-  const list=IDX.chapters, i=list.findIndex(x=>x.id===id);
-  const grp={gen:'Tomo II · Generalidades',tec:'Tomo II · Técnica y kumite',anx:'Anexos · Tomo III'}[c.group];
+  const list=IDX.chapters.filter(x=>(x.group==='kob')===(c.group==='kob')), i=list.findIndex(x=>x.id===id);
+  const grp={gen:'Tomo II · Generalidades',tec:'Tomo II · Técnica y kumite',anx:'Anexos · Tomo III',kob:'Kobudo · Bo'}[c.group];
   const prev=list[i-1], next=list[i+1];
   $('main').innerHTML=`<div class="eyebrow">${grp}</div><h1>${esc(c.title)}</h1><article class="prose">${c.html.replace(/<table>/g,'<div class="tablewrap"><table>').replace(/<\/table>/g,'</table></div>')}</article>
    <div class="pager"><span>${prev?`← <a href="#t-${prev.id}">${esc(prev.title)}</a>`:''}</span><span>${next?`<a href="#t-${next.id}">${esc(next.title)}</a> →`:''}</span></div>`;
