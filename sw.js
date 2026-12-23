@@ -1,8 +1,8 @@
 /* Service worker: la carcasa y los índices se precargan; el resto (katas y capítulos, ~66 MB en total)
    se guarda al visitarlo y se sirve de la caché, refrescándose en segundo plano. */
-const VERSION = 'v10';
+const VERSION = 'v11';
 const SHELL = `shell-${VERSION}`, RUNTIME = `runtime-${VERSION}`;
-const PRECACHE = ['./', 'index.html', 'karate.css', 'karate.js', 'manifest.webmanifest', 'data/index.json', 'data/search.json',
+const PRECACHE = ['./', 'index.html', 'karate.css', 'karate.js', 'site.css', 'site.js', 'manifest.webmanifest', 'data/index.json', 'data/search.json',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
