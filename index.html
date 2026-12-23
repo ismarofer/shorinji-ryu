@@ -213,6 +213,7 @@ figure.chart img{max-width:100%;height:auto;display:block;margin:0 auto}
 </style>
 <link rel="stylesheet" href="karate.css">
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="tecnica.css">
 
 <header class="top" id="top">
   <div class="bar">
@@ -242,6 +243,7 @@ figure.chart img{max-width:100%;height:auto;display:block;margin:0 auto}
 
 <script src="karate.js"></script>
 <script src="site.js"></script>
+<script src="tecnica.js"></script>
 <script>
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
@@ -482,10 +484,10 @@ async function chapterView(id){
   $('main').innerHTML=`<div class="eyebrow">${grp}</div><h1>${esc(c.title)}</h1><article class="prose">${c.html.replace(/<table>/g,'<div class="tablewrap"><table>').replace(/<\/table>/g,'</table></div>')}</article>
    <div class="pager"><span>${prev?`← <a href="#t-${prev.id}">${esc(prev.title)}</a>`:''}</span><span>${next?`<a href="#t-${next.id}">${esc(next.title)}</a> →`:''}</span></div>`;
   const art=document.querySelector('.prose');
-  if(KX.has(id))KX.enhance(id,art,{title:c.title,grp,katas:IDX.katas});else SITE.chapter(id,art,{title:c.title,grp});
+  if(KX.has(id))KX.enhance(id,art,{title:c.title,grp,katas:IDX.katas});else SITE.chapter(id,art,{title:c.title,grp,katas:IDX.katas});
   if(PENDQ){
     const toks=norm(PENDQ).split(/\s+/).filter(Boolean); PENDQ=null;
-    const el=[...document.querySelectorAll('.prose p,.prose li,.prose tr,.prose h2,.prose h3')].find(e=>{const n=norm(e.textContent);return toks.every(t=>n.includes(t))});
+    const el=[...document.querySelectorAll('.prose p,.prose li,.prose tr,.prose dt,.prose dd,.prose h2,.prose h3')].find(e=>{const n=norm(e.textContent);return toks.every(t=>n.includes(t))});
     if(el){KX.reveal(el);setTimeout(()=>{el.scrollIntoView({block:'center'});el.classList.add('flash')},80)}
   }
 }
