@@ -189,3 +189,17 @@
   .kx-nums strong{font-size:10.5px;letter-spacing:0}
 }
 @media (prefers-reduced-motion:reduce){.kx-hub a,.kx-precepts button,.kx-tree .node,.kx-tree path{transition:none}}
+
+/* normativa RFEK */
+.kx .kx-pg,.kx .kx-src{font-family:var(--f-mono);font-size:12px;color:var(--muted)}
+.kx h3{margin:22px 0 8px}
+.kx-grade .kx-q summary::after{content:"+";padding-left:12px}
+.kx-grade .kx-q[open] summary::after{content:"−"}
+.kx-grade .kx-q summary{padding-right:14px}
+.kx-q{background:var(--paper);border:1px solid var(--line);border-radius:10px;margin:0 0 8px}
+.kx-q summary{cursor:pointer;font-weight:700;padding:10px 14px}
+.kx-q[open] summary{color:var(--accent)}
+.prose.kx .kx-q p{margin:0;padding:0 14px 12px}
+.kx ul.kx-voc{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:8px}
+.kx ul.kx-voc li{margin:0;background:var(--sheet);border:1px solid var(--line);border-radius:10px;padding:8px 12px;line-height:1.35}
+.kx ul.kx-voc strong{display:block}

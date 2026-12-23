@@ -15,11 +15,12 @@ const META={
   'sabiduria':{k:'道',     d:'El cuento del príncipe y las tres puertas.'},
   'lexico':   {k:'言葉',   d:'El vocabulario japonés, con filtro y los números.'},
   'grados':   {k:'段位',   d:'Qué se pide para cada cinturón.'},
+  'normativa-rfek':{k:'審査', d:'Exámenes de cinturón negro y dan en la federación española.'},
   'escuelas': {k:'流派',   d:'El árbol de maestros y alumnos de cada escuela.'}
 };
 const GROUPS=[['El arte',['que-es','espiritu','kata','sabiduria']],
   ['El dojo',['butoku-kai','dojo-kun','normas','dominarse','entrenar']],
-  ['Referencia',['lexico','grados','escuelas']]];
+  ['Referencia',['lexico','grados','normativa-rfek','escuelas']]];
 
 const h=(tag,cls,html)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e};
 const txt=e=>e.textContent.replace(/\s+/g,' ').trim();
@@ -220,6 +221,23 @@ const DEC={
     rail.appendChild(all);
     table.querySelector('.tablewrap').classList.add('kx-table');
   },
+  'normativa-rfek'(a,ctx){
+    const BELT={'Cinturón negro':0,'1.er dan':1,'2.º dan':2,'3.er dan':3};
+    a.querySelector(':scope>p').classList.add('kx-lead');
+    quote(find(a,':scope>p',/^No es el programa/),'kx-callout');
+    const rail=h('nav','kx-belts');
+    a.querySelector(':scope>h2').before(rail);
+    for(const sec of sections(a)){
+      const t=sec.querySelector('h2'),title=txt(t);
+      if(!(title in BELT))continue;
+      const d=h('details','kx-grade');d.style.setProperty('--belt','#16171b');if(BELT[title])d.style.setProperty('--stripes',BELT[title]);
+      const sum=h('summary');t.innerHTML=`<span class="belt" aria-hidden="true">${'<i></i>'.repeat(BELT[title])}</span><span class="g">${title}</span>`;
+      sum.appendChild(t);const body=h('div','body');body.append(...sec.childNodes);d.append(sum,body);sec.replaceWith(d);
+      const b=h('button',null,`<i style="background:#16171b"></i>${title}`);b.type='button';
+      b.onclick=()=>{d.open=true;d.scrollIntoView({behavior:'smooth'})};rail.appendChild(b);
+    }
+    for(const t of a.querySelectorAll('.tablewrap'))t.classList.add('kx-table');
+  },
   'escuelas'(a){
     const intro=a.querySelector('p');
     intro.innerHTML='Quién enseñó a quién en las principales escuelas de karate, redibujado a partir de los organigramas del Tomo III. Toca un nombre para resaltar sus maestros y sus alumnos.';
@@ -395,7 +413,7 @@ window.KX={
     const main=article.parentNode;
     const mins=Math.max(1,Math.round(txt(article).split(' ').length/200));
     main.querySelector(':scope>.eyebrow')?.remove();main.querySelector(':scope>h1')?.remove();
-    article.before(h('header','kx-hero',`<span class="kx-ghost" lang="ja" aria-hidden="true">${META[id].k}</span><div class="eyebrow"><a href="#karate">Karate</a> · ${ctx.grp}</div><h1></h1><p>${META[id].d}</p>${['lexico','escuelas','grados'].includes(id)?'':`<span class="kx-mins">${mins} min de lectura</span>`}`));
+    article.before(h('header','kx-hero',`<span class="kx-ghost" lang="ja" aria-hidden="true">${META[id].k}</span><div class="eyebrow"><a href="#karate">Karate</a> · ${id==='normativa-rfek'?'Federación española':ctx.grp}</div><h1></h1><p>${META[id].d}</p>${['lexico','escuelas','grados','normativa-rfek'].includes(id)?'':`<span class="kx-mins">${mins} min de lectura</span>`}`));
     article.previousSibling.querySelector('h1').textContent=ctx.title;
     article.classList.add('kx','kx-'+id);
     try{DEC[id](article,ctx)}catch(e){console.error(e)}
