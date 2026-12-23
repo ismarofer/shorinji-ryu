@@ -211,6 +211,7 @@ figure.chart img{max-width:100%;height:auto;display:block;margin:0 auto}
 .note{margin-top:40px;font-size:12.5px;color:var(--muted);max-width:70ch;border-top:1px solid var(--line);padding-top:14px}
 .loading{color:var(--muted);padding:40px 0}
 </style>
+<link rel="stylesheet" href="karate.css">
 
 <header class="top" id="top">
   <div class="bar">
@@ -238,6 +239,7 @@ figure.chart img{max-width:100%;height:auto;display:block;margin:0 auto}
   <main id="main"><p class="loading">Cargando…</p></main>
 </div>
 
+<script src="karate.js"></script>
 <script>
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
@@ -284,7 +286,7 @@ const chLi=(l,hc)=>l.map(c=>`<li><a href="#t-${c.id}"${hc===c.id?' aria-current=
 const kaLi=(b,hk)=>inBranch(b).map(k=>`<li><a href="#k-${k.slug}"${hk===k.slug?' aria-current="page"':''}>${esc(k.name)}<span class="c">${k.n}</span></a></li>`).join('');
 function markNav(){
   const hk=hereKata(), hc=hereCh();
-  const sec=hk?(hk.startsWith('bo-')?'kobudo':'kata'):hc?(KIHON().some(c=>c.id===hc)?'kihon':KOBCH().some(c=>c.id===hc)?'kobudo':'karate'):null;
+  const sec=hk?(hk.startsWith('bo-')?'kobudo':'kata'):hc?(KIHON().some(c=>c.id===hc)?'kihon':KOBCH().some(c=>c.id===hc)?'kobudo':'karate'):cur_()==='karate'?'karate':null;
   document.querySelectorAll('.mi').forEach(b=>b.classList.toggle('here',b.dataset.menu===sec));
 }
 function showMenu(id){
@@ -292,7 +294,7 @@ function showMenu(id){
   closeAll(); openMenu=id;
   const hk=hereKata(), hc=hereCh();
   let h;
-  if(id==='karate')h=`<div class="pin"><h3>Karate</h3><p class="d">Qué es el karate, su espíritu y su teoría, junto con el vocabulario y los materiales de referencia.</p>
+  if(id==='karate')h=`<div class="pin"><h3><a href="#karate" style="color:inherit;text-decoration:none">Karate →</a></h3><p class="d">Qué es el karate, su espíritu y su teoría, junto con el vocabulario y los materiales de referencia.</p>
     <div class="cols"><div><h4>Teoría y espíritu</h4><ul class="links">${chLi(TEO(),hc)}</ul></div><div><h4>Vocabulario y referencia</h4><ul class="links">${chLi(REF(),hc)}</ul></div></div></div>`;
   else if(id==='kihon')h=`<div class="pin"><h3>Kihon</h3><p class="d">Técnica básica: saludo, posiciones, defensas, ataques y kumite básico.</p><ul class="links">${chLi(KIHON(),hc)}</ul></div>`;
   else if(id==='kobudo'){
@@ -315,7 +317,7 @@ function drawerHTML(){
   const inL=l=>!!hc&&l.some(c=>c.id===hc);
   return `<div class="dh"><b>Shorinji-Ryu</b><button class="icon" id="dclose" aria-label="Cerrar menú"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
    <ul><li><a href="#inicio"${cur_()==='inicio'||!cur_()?' aria-current="page"':''}>Inicio</a></li></ul>
-   ${od(inL(TEO())||inL(REF()),'Karate',`<h4>Teoría y espíritu</h4>${ul(chLi(TEO(),hc))}<h4>Vocabulario y referencia</h4>${ul(chLi(REF(),hc))}`)}
+   ${od(cur_()==='karate'||inL(TEO())||inL(REF()),'Karate',`<ul><li><a href="#karate"${cur_()==='karate'?' aria-current="page"':''}>Todo Karate</a></li></ul><h4>Teoría y espíritu</h4>${ul(chLi(TEO(),hc))}<h4>Vocabulario y referencia</h4>${ul(chLi(REF(),hc))}`)}
    ${od(inL(KIHON()),'Kihon',ul(chLi(KIHON(),hc)))}
    ${od(!!hkk,'Kata',BRS.map(b=>od(hkk&&hkk.branch===b,`${BR[b].name} <span class="c">${inBranch(b).length}</span>`,ul(kaLi(b,hk)))).join(''))}
    ${od(!!hkb||inL(KOBCH()),'Kobudo',`<h4>Bo · técnica</h4>${ul(chLi(KOBCH(),hc))}<h4>Bo · ${KOBB.kyu.toLowerCase()}</h4>${ul(kbLi('kyu'))}<h4>Bo · ${KOBB.dan.toLowerCase()}</h4>${ul(kbLi('dan'))}`)}`;
@@ -475,10 +477,11 @@ async function chapterView(id){
   const prev=list[i-1], next=list[i+1];
   $('main').innerHTML=`<div class="eyebrow">${grp}</div><h1>${esc(c.title)}</h1><article class="prose">${c.html.replace(/<table>/g,'<div class="tablewrap"><table>').replace(/<\/table>/g,'</table></div>')}</article>
    <div class="pager"><span>${prev?`← <a href="#t-${prev.id}">${esc(prev.title)}</a>`:''}</span><span>${next?`<a href="#t-${next.id}">${esc(next.title)}</a> →`:''}</span></div>`;
+  if(KX.has(id))KX.enhance(id,document.querySelector('.prose'),{title:c.title,grp,katas:IDX.katas});
   if(PENDQ){
     const toks=norm(PENDQ).split(/\s+/).filter(Boolean); PENDQ=null;
     const el=[...document.querySelectorAll('.prose p,.prose li,.prose tr,.prose h2,.prose h3')].find(e=>{const n=norm(e.textContent);return toks.every(t=>n.includes(t))});
-    if(el){setTimeout(()=>{el.scrollIntoView({block:'center'});el.classList.add('flash')},80)}
+    if(el){KX.reveal(el);setTimeout(()=>{el.scrollIntoView({block:'center'});el.classList.add('flash')},80)}
   }
 }
 
@@ -486,12 +489,13 @@ async function chapterView(id){
 async function route(){
   const raw=location.hash.slice(1)||'inicio';
   const [h,lab0]=raw.split('/'); const lab=lab0!=null?decodeURIComponent(lab0):null;
-  closeAll(); markNav();
-  document.body.classList.toggle('home',!['k-','b-','t-'].some(x=>h.startsWith(x)));
+  closeAll(); markNav(); KX.hideProgress();
+  document.body.classList.toggle('home',h!=='karate'&&!['k-','b-','t-'].some(x=>h.startsWith(x)));
   try{
     if(h.startsWith('k-'))await kataView(h.slice(2),'kata',lab);
     else if(h.startsWith('b-'))await kataView(h.slice(2),'bunkai',lab);
     else if(h.startsWith('t-'))await chapterView(h.slice(2));
+    else if(h==='karate'){stop();$('main').innerHTML=KX.hub(IDX.chapters)}
     else home();
     document.title=h==='inicio'?'Shorinji-Ryu':(document.querySelector('h1')?.textContent||'')+(' · Shorinji-Ryu');
   }catch(err){$('main').innerHTML=`<p class="loading">No se ha podido cargar esta sección. Vuelve a intentarlo recargando la página.</p>`}
