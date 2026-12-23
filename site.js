@@ -36,7 +36,7 @@ window.SITE={
   arm,
   home(I){
     const tec=I.chapters.filter(c=>c.group==='tec').length;
-    const S=[['karate','空手','Karate','El arte, el dojo, el léxico, los grados y las escuelas.','12 capítulos'],
+    const S=[['karate','空手','Karate','El arte, el dojo, el léxico, los grados y las escuelas.','13 capítulos'],
       ['kihon','基本','Kihon','Saludo, posiciones, defensas, ataques y kumite.',tec+' capítulos'],
       ['kata','型','Kata','Movimiento a movimiento, con reproductor y bunkai.',I.katas.length+' katas'],
       ['kobudo','古武道','Kobudo','Técnica y katas de las armas tradicionales.',(I.kobudo||[]).length+' katas']];

@@ -270,8 +270,8 @@ const kobIn=(g,w='bo')=>KOB().filter(k=>k.weapon===w&&(g==='kyu')===/kyu/.test(k
 const allKatas=()=>IDX.katas.concat(KOB());
 const isKob=k=>!!k&&!!k.weapon;
 const famName=k=>isKob(k)?'Kobudo · '+k.weapon[0].toUpperCase()+k.weapon.slice(1):(BR[k.branch]||{name:''}).name;
-const REF=()=>IDX.chapters.filter(c=>['lexico','grados','escuelas'].includes(c.id));
-const TEO=()=>IDX.chapters.filter(c=>c.group==='gen'&&!['lexico','grados'].includes(c.id));
+const REF=()=>IDX.chapters.filter(c=>['lexico','grados','normativa-rfek','escuelas'].includes(c.id));
+const TEO=()=>IDX.chapters.filter(c=>c.group==='gen'&&!['lexico','grados','normativa-rfek'].includes(c.id));
 const inBranch=b=>IDX.katas.filter(k=>k.branch===b).sort((x,y)=>x.name.localeCompare(y.name,'es'));
 const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const cur_=()=>location.hash.slice(1).split('/')[0];
