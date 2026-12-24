@@ -1,0 +1,86 @@
+@kata shodan | Shodan no tan bo
+>Primer kata de tan bo, con un bastón corto en cada mano. Trabaja los golpes <em>yoko</em>, <em>shomen</em> y <em>yokomen</em> y las paradas básicas. Se estudia con Nidan en un bunkai por parejas.
+Inicio | Anunciar: SHODAN NO TAN BO.
+· | Presentar los tan bo.
+Kamae | Kamae.
+1 | Golpear yoko chudan derecho avanzando el pie derecho.
+2 | Golpear yoko chudan izquierdo avanzando un paso.
+3 | Golpear shomen avanzando el pie derecho.
+4 | Parar soto uke chudan izquierdo retrocediendo un paso.
+5 | Parar gedan barai izquierdo levantando el pie izquierdo.
+6 | Parar jodan uke izquierdo.
+7 | Avanzar un paso golpeando gyaku yokomen derecho (de revés).
+8 | Retrasar el pie derecho y parar jodan uke izquierdo.
+9 | Parar gedan barai izquierdo levantando el pie izquierdo.
+10 | Avanzar el pie derecho golpeando yoko chudan derecho.
+11 | El bastón es desviado a la izquierda.
+12 | Retrasar el pie derecho parando uchi uke jodan izquierdo.
+13 | Avanzar el pie derecho golpeando yokomen derecho.
+14 | Kamae.
+15 | Avanzar el pie derecho golpeando yokomen derecho.
+16 | Parar gedan barai derecho levantando el pie derecho.
+17 | Apoyar el pie derecho y golpear yokomen derecho.
+18 | Retroceder un paso parando soto uke izquierdo.
+19 | Kamae.
+20 | Avanzar el pie derecho golpeando shomen derecho. KIAI
+Fin | Retroceder 3 pasos. Presentar los tan bo. Fin.
+
+@kata nidan | Nidan no tan bo
+>Segundo kata de tan bo. Introduce las paradas a dos bastones (<em>morote uke</em>), el enrollado del arma contraria y el pinchazo a los ojos.
+Inicio | Anunciar: NIDAN NO TAN BO.
+· | Presentar los tan bo.
+Kamae | Kamae.
+1 | Parar soto uke chudan derecho.
+2 | Retroceder un paso parando soto uke chudan izquierdo.
+3 | Avanzar el pie izquierdo parando jodan uke derecho.
+4 | Avanzar el pie derecho golpeando gyaku yoko (de revés) derecho.
+5 | En el sitio, golpear age uchi gedan derecho (golpe ascendente).
+6 | En el sitio, golpear shomen derecho.
+7 | Retrasar el pie derecho parando soto uke jodan izquierdo.
+8 | Avanzar el pie derecho golpeando shomen derecho.
+9 | En el sitio, golpear age uchi gedan derecho.
+10 | Parar morote soto uke chudan a la izquierda.
+11 | Con el tan bo izquierdo, enrollar el bastón del adversario mientras se arma el brazo derecho.
+12 | Golpear de revés jodan derecho.
+13 | Retroceder parando morote soto uke jodan a la izquierda.
+14 | Gedan kamae.
+15 | Avanzar el pie derecho golpeando yokomen.
+16 | En el sitio, golpear gyaku age uchi gedan izquierdo (golpe ascendente).
+17 | Parar morote soto uke jodan a la izquierda.
+18 | Avanzar en kake dachi pinchando a los ojos.
+19 | Kamae.
+20 | Parar jodan uke izquierdo, con el bastón derecho apoyado en el izquierdo.
+21 | Bajar el bastón izquierdo y avanzar un paso golpeando shomen.
+Fin | Retroceder 3 pasos. Presentar los tan bo. Fin.
+
+@bunkai shodan nidan
+>Por parejas: A hace Nidan no tan bo y B hace Shodan no tan bo.
+Inicio | A y B están frente a frente. A la izquierda, A hace el kata Nidan; a la derecha, B hace el kata Shodan.
+· | Se saludan.
+· | Vuelven a la posición de espera.
+· | Presentan los tan bo.
+· | Se ponen en guardia por la derecha.
+1 | B avanza el pie derecho y golpea yoko chudan. A para soto uke chudan derecho, retirando ligeramente el cuerpo en neko dachi.
+2 | B avanza el pie izquierdo y golpea soto chudan izquierdo. A retrocede un paso y para soto uke chudan izquierdo.
+3 | B avanza el pie derecho y golpea shomen derecho. A para jodan uke derecho esquivando a la izquierda.
+4 | A avanza el pie derecho y golpea de revés jodan derecho. B retrasa el pie derecho y para soto uke jodan izquierdo.
+5 | A golpea age uchi gedan derecho. B levanta el pie izquierdo y para gedan barai izquierdo.
+6 | A golpea shomen derecho. B para age uke jodan izquierdo.
+7 | B avanza el pie derecho y golpea de revés jodan derecho. A para soto uke jodan izquierdo.
+8 | A avanza el pie derecho y golpea shomen derecho. B retrasa el pie derecho y para age uke jodan izquierdo.
+9 | A golpea age uchi gedan derecho. B levanta el pie izquierdo y para gedan barai izquierdo.
+10 | B avanza el pie derecho y golpea yoko chudan derecho. A para morote soto uke chudan a la izquierda.
+11 | A baja el bastón del adversario con el tan bo izquierdo y a la vez arma el tan bo derecho para golpear de revés.
+12 | A avanza el pie izquierdo en kake dachi y golpea de revés jodan derecho. B retrasa el pie derecho y para soto uke jodan izquierdo.
+13 | B avanza el pie derecho y golpea yokomen derecho. A para morote soto uke jodan a la izquierda retrocediendo.
+14 | Kamae.
+15 | A y B avanzan a la vez el pie derecho y golpean yokomen derecho.
+16 | A encadena golpeando gyaku age uchi gedan. B para gedan barai derecho levantando el pie derecho.
+17 | B responde golpeando yokomen derecho. A para morote soto uke jodan a la izquierda.
+18 | A avanza el pie izquierdo y pincha a los ojos con el tan bo derecho. B retrasa el pie derecho y para soto uke jodan izquierdo.
+19 | Kamae.
+20 | B avanza el pie derecho y golpea yokomen derecho. KIAI. A para age uke jodan izquierdo, con el tan bo derecho apoyado en el izquierdo.
+21 | A baja el bastón del adversario con el tan bo izquierdo mientras arma el derecho.
+22 | A, sin dejar de controlar el bastón del adversario, avanza el pie derecho y golpea shomen derecho. KIAI
+· | A y B vuelven a su sitio, presentan los tan bo y saludan.
+Fin | Pasan los tan bo a la mano izquierda. Fin.
