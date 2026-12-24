@@ -1,0 +1,152 @@
+@kata sandan | Sandan no tonfa
+>Tercer kata de tonfa. Añade golpes de revés, saltos y la patada <em>mae geri</em>. Se estudia con Yondan en un bunkai por parejas.
+Inicio | Posición de partida.
+Kamae | Kamae.
+1 | Avanzar el pie derecho en zenkutsu y golpear yokomen derecho.
+2 | Avanzar el pie izquierdo en kake dachi y punzar jodan derecho.
+3 | Retrasar el pie izquierdo en neko dachi y parar age uke jodan derecho.
+4 | Avanzar el pie izquierdo en zenkutsu y golpear otoshi jodan izquierdo.
+5 | Golpear ura tettsui gedan izquierdo.
+6 | Retrasar el pie izquierdo en neko dachi y parar soto uke chudan derecho.
+7 | Avanzar el pie izquierdo en zenkutsu y golpear otoshi jodan izquierdo.
+8 | Avanzar el pie derecho en zenkutsu y golpear yokomen derecho.
+9 | Avanzar el pie izquierdo en zenkutsu y golpear otoshi jodan izquierdo.
+10 | Saltar para esquivar un golpe a los pies.
+11 | Golpear otoshi jodan derecho.
+12 | Parar gedan barai derecho levantando el pie derecho.
+13 | Apoyar el pie derecho en zenkutsu y golpear otoshi jodan derecho.
+14 | Retrasar el pie derecho en neko dachi y parar soto uke gedan izquierdo.
+15 | Retrasar el pie izquierdo en neko dachi y parar age uke jodan derecho.
+16 | Kamae.
+17 | Avanzar el pie derecho en zenkutsu y golpear otoshi jodan derecho.
+18 | Avanzar el pie izquierdo en zenkutsu y golpear ura jodan izquierdo.
+19 | Avanzar el pie derecho en zenkutsu y golpear ura jodan derecho.
+20 | Retrasar el pie derecho en neko dachi y parar age uke jodan izquierdo.
+21 | Patada mae geri chudan derecha.
+22 | Apoyar el pie derecho en zenkutsu y golpear otoshi jodan derecho.
+23 | Parar gedan barai derecho levantando el pie derecho.
+24 | Apoyar el pie derecho, avanzar el izquierdo en zenkutsu y golpear yokomen izquierdo.
+25 | Golpear gyaku yoko gedan derecho.
+26 | Retrasar el pie izquierdo en neko dachi y parar age uke jodan derecho.
+27 | Parar gedan barai derecho.
+28 | Esquivar un golpe yokomen agachándose.
+29 | Golpear yoko gedan derecho.
+30 | Kamae.
+31 | Ante un golpe vertical, esquivar a la izquierda.
+32 | Agacharse para esquivar un golpe horizontal jodan.
+33 | Levantarse golpeando otoshi jodan derecho.
+34 | Saltar para esquivar un golpe a los pies.
+35 | Al caer al suelo, golpear otoshi jodan derecho.
+36 | Golpear yoko gedan derecho.
+37 | Avanzar el pie izquierdo en zenkutsu y golpear yoko gedan izquierdo.
+38 | Avanzar el pie derecho en zenkutsu y golpear yoko chudan derecho.
+39 | Retrasar el pie derecho en neko dachi y parar soto uke chudan izquierdo.
+40 | Kamae.
+41 | Avanzar el pie derecho en zenkutsu y golpear otoshi jodan derecho. KIAI
+42 | Parar gedan barai derecho levantando el pie derecho.
+43 | Parar age uke jodan derecho.
+Fin | Fin del kata.
+
+@kata yondan | Yondan no tonfa
+>Cuarto kata de tonfa. Trabaja las paradas <em>uchi uke</em>, las esquivas agachándose o saltando y el trabajo rodilla en tierra.
+Inicio | Posición de partida.
+Kamae | Kamae.
+1 | Parar soto uke jodan derecho en neko dachi.
+2 | Retrasar el pie derecho en neko dachi y parar uchi uke jodan derecho.
+3 | Avanzar el pie derecho en zenkutsu y golpear otoshi jodan derecho.
+4 | Retrasar el pie derecho en neko dachi y parar age uke jodan izquierdo.
+5 | Parar gedan barai izquierdo levantando el pie izquierdo.
+6 | Avanzar el pie derecho en zenkutsu y golpear yoko chudan derecho.
+7 | Retrasar el pie derecho en neko dachi y parar age uke jodan izquierdo.
+8 | Retrasar el pie izquierdo en neko dachi y parar soto uke jodan derecho.
+9 | Retrasar el pie derecho en neko dachi y parar age uke jodan izquierdo.
+10 | Poner la rodilla izquierda en el suelo y golpear yoko gedan derecho.
+11 | Parar age uke jodan derecho.
+12 | Golpear gyaku yoko gedan izquierdo.
+13 | Parar age uke jodan izquierdo.
+14 | Avanzar el pie izquierdo en zenkutsu y golpear yoko gedan izquierdo.
+15 | Avanzar el pie derecho en zenkutsu y golpear otoshi jodan derecho.
+16 | Kamae.
+17 | Parar age uke jodan derecho.
+18 | Retrasar el pie derecho en neko dachi y parar uchi uke jodan izquierdo.
+19 | Retrasar el pie izquierdo en neko dachi y parar uchi uke jodan derecho.
+20 | Golpear morote otoshi jodan en zenkutsu.
+21 | Recibe la patada mae geri chudan.
+22 | Retrasar el pie derecho en neko dachi y parar age uke jodan izquierdo.
+23 | Golpear yoko gedan izquierdo en zenkutsu.
+24 | Parar morote soto uke jodan en neko dachi.
+25 | Parar gedan barai izquierdo levantando el pie izquierdo.
+26 | Avanzar el pie derecho en zenkutsu y golpear otoshi jodan derecho.
+27 | Golpear age uchi gedan derecho.
+28 | Golpear yokomen derecho.
+29 | Saltar para esquivar un ataque a las rodillas.
+30 | Kamae.
+31 | Avanzar el pie derecho en zenkutsu y golpear otoshi jodan derecho.
+32 | Golpear ura jodan derecho (de revés).
+33 | Parar age uke jodan izquierdo poniendo la rodilla izquierda en el suelo.
+34 | Golpear yoko gedan derecho.
+35 | Levantarse en neko dachi y parar age uke jodan izquierdo.
+36 | Retrasar el pie izquierdo en neko dachi y parar soto uke gedan derecho.
+37 | Retrasar el pie derecho en neko dachi y parar soto uke gedan izquierdo.
+38 | Retrasar el pie izquierdo en neko dachi y parar soto uke chudan derecho.
+39 | Avanzar el pie izquierdo en zenkutsu y golpear yoko chudan izquierdo.
+40 | Kamae.
+41 | Avanzar el pie izquierdo a 45° a la izquierda y parar age uke jodan derecho.
+42 | Avanzar el pie derecho y golpear ura tettsui gedan derecho.
+43 | Golpear otoshi jodan derecho.
+44 | Golpear gyaku zuki chudan izquierdo.
+45 | Punzada nukite jodan derecha. KIAI
+Fin | Fin del kata.
+
+@bunkai sandan yondan
+>Por parejas: A hace Sandan no tonfa y B hace Yondan no tonfa.
+Inicio | A y B están frente a frente.
+· | Se saludan.
+· | Y vuelven a la posición de espera.
+Kamae | Kamae.
+1 | A avanza el pie derecho y golpea yoko chudan derecho. B retrasa el pie izquierdo y para soto uke chudan derecho.
+2 | A retira su tonfa, avanza el pie izquierdo en kake dachi y da una punzada nukite jodan derecha. B retrasa el pie derecho y para uchi uke derecho.
+3 | B avanza el pie derecho y golpea otoshi jodan derecho. A retrasa el pie izquierdo y para age uke jodan derecho.
+4 | A avanza el pie izquierdo y golpea otoshi jodan izquierdo. B retrasa el pie derecho y para age uke jodan izquierdo.
+5 | A golpea de revés gedan izquierdo. B para gedan barai izquierdo levantando el pie izquierdo.
+6 | B avanza el pie derecho y golpea yoko chudan derecho. A retrasa el pie izquierdo y para soto uke derecho.
+7 | A avanza el pie izquierdo y golpea otoshi jodan izquierdo. B retrasa el pie derecho y para age uke jodan izquierdo.
+8 | A avanza el pie derecho y golpea yokomen derecho. B retrasa el pie izquierdo y para soto uke jodan derecho.
+9 | A avanza el pie izquierdo y golpea otoshi jodan izquierdo. B retrasa el pie derecho y para age uke jodan izquierdo.
+10 | B pone la rodilla izquierda en el suelo y golpea yoko gedan derecho. A salta para esquivar el golpe.
+11 | A golpea otoshi jodan derecho. B para age uke jodan derecho.
+12 | B golpea gyaku yoko gedan izquierdo. A para gedan barai derecho levantando el pie derecho.
+13 | A apoya el pie derecho y golpea otoshi jodan derecho. B para age uke jodan izquierdo.
+14 | B se levanta y avanza el pie izquierdo golpeando yoko gedan izquierdo. A retrasa el pie derecho y para soto uke gedan izquierdo.
+15 | B avanza el pie derecho y golpea otoshi jodan derecho. A retrasa el pie izquierdo y para age uke jodan derecho.
+16 | Kamae.
+17 | A avanza el pie derecho y golpea otoshi jodan derecho. B para age uke jodan derecho.
+18 | A avanza el pie izquierdo y golpea de revés jodan izquierdo. B retrasa el pie derecho y para uchi uke jodan izquierdo.
+19 | A avanza el pie derecho y golpea de revés jodan derecho. B retrasa el pie izquierdo y para uchi uke jodan derecho.
+20 | B golpea morote otoshi jodan. A retrasa el pie derecho y para age uke jodan izquierdo.
+21 | A da una patada mae geri chudan derecha. B la recibe.
+22 | A apoya el pie derecho delante y golpea otoshi jodan derecho. B retrasa el pie derecho y para age uke jodan izquierdo.
+23 | B golpea yoko gedan izquierdo. A para gedan barai derecho levantando el pie derecho.
+24 | A avanza el pie izquierdo y golpea yokomen izquierdo. B para morote soto uke jodan.
+25 | A golpea gyaku yoko gedan derecho. B para gedan barai izquierdo levantando el pie izquierdo.
+26 | B avanza el pie derecho y golpea otoshi jodan derecho. A retrasa el pie izquierdo y para age uke jodan derecho.
+27 | B golpea yoko gedan derecho. A para gedan barai derecho.
+28 | B golpea yokomen derecho. A esquiva agachándose.
+29 | A golpea yoko gedan derecho. B salta para esquivar el golpe.
+30 | Kamae.
+31 | B avanza el pie derecho y golpea otoshi jodan derecho. A esquiva a la izquierda.
+32 | B golpea ura jodan derecho (de revés). A esquiva agachándose.
+33 | A se levanta y golpea otoshi jodan derecho. B se agacha parando age uke jodan izquierdo.
+34 | B golpea yoko gedan derecho. A esquiva el golpe saltando.
+35 | A golpea otoshi jodan derecho. B se levanta y para age uke jodan izquierdo.
+36 | A golpea yoko gedan derecho. B para soto uke gedan derecho.
+37 | A avanza el pie izquierdo y golpea yoko gedan izquierdo. B retrasa el pie derecho y para soto uke gedan izquierdo.
+38 | A avanza el pie derecho y golpea yoko chudan derecho. B retrasa el pie izquierdo y para soto uke chudan derecho.
+39 | B avanza el pie izquierdo y golpea yoko chudan izquierdo. A retrasa el pie derecho y para soto uke chudan izquierdo.
+40 | Kamae.
+41 | A avanza el pie derecho y golpea otoshi jodan derecho. B esquiva a la izquierda parando gyaku age uke jodan derecho.
+42 | B avanza el pie derecho y golpea de revés gedan derecho. A para gedan barai derecho levantando el pie derecho.
+43 | B golpea otoshi jodan derecho. A para age uke jodan derecho.
+44 | B golpea gyaku zuki chudan izquierdo.
+45 | B da una punzada nukite jodan derecha. KIAI
+Fin | Fin del bunkai.
