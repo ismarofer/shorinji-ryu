@@ -1,0 +1,94 @@
+@kata noburi-ryu | Noburi ryu no tan bo
+>Kata superior de tan bo. Usa los dos bastones a la vez, los golpes en ocho y la parada en cruz <em>juji uke</em>.
+Inicio | Anunciar: NOBURI RYU NO TAN BO.
+1 | Presentar los tan bo.
+2 | Parar juji uke jodan.
+3 | Retrasar el pie izquierdo y poner los tan bo en V.
+4 | Avanzar el pie izquierdo y parar juji uke jodan.
+5 | Armar los bastones por encima de la cabeza.
+6 | Avanzar el pie derecho y golpear morote shomen.
+7 | En el sitio, parar gedan derecho.
+8 | En el sitio, golpear gyaku shomen izquierdo.
+9 | En el sitio, parar chudan izquierdo.
+10 | En el sitio, golpear shomen derecho.
+11 | Girar a la derecha, mirando al sur, y golpear jodan con los dos bastones en vertical.
+12 | Retrasar el pie izquierdo en kake dachi golpeando gedan con los dos bastones.
+13 | Avanzar el pie izquierdo en kiba dachi y golpear jodan con los dos bastones.
+14 | Girar a la izquierda y golpear gyaku shomen derecho.
+15 | En el sitio, parar chudan derecho.
+16 | En el sitio, golpear shomen izquierdo.
+17 | Girar hacia atrás y golpear gyaku shomen izquierdo.
+17 | Vista de frente del movimiento 17.
+18 | Parar chudan izquierdo.
+18 | Vista de frente.
+19 | Golpear shomen derecho.
+19 | Vista de frente del movimiento 19.
+20 | Girar a la derecha: kamae con el tan bo izquierdo vertical y el derecho apuntando al frente.
+21 | Golpear gyaku shomen derecho.
+22 | En el sitio, parar chudan derecho.
+23 | En el sitio, golpear shomen izquierdo.
+24 | En el sitio, armar el bastón izquierdo.
+25 | Golpear shomen izquierdo.
+26 | Parar chudan izquierdo.
+27 | Armar el bastón derecho.
+28 | Avanzar el pie derecho y golpear shomen derecho.
+29 | Avanzar el pie derecho en kake dachi y pinchar con los dos bastones.
+30 | Retroceder 2 pasos haciendo girar el bastón derecho.
+31 | Avanzar el pie derecho en kiba dachi y golpear de revés hacia arriba con los 2 bastones.
+32 | Desplazar el pie izquierdo en kake dachi y golpear en vertical jodan con los 2 bastones.
+33 | Retrasar el pie derecho y golpear de revés hacia arriba jodan izquierdo.
+34 | Girar los brazos (golpe en ocho con los 2 bastones) 7 veces.
+35 | Levantar la rodilla izquierda y parar gedan izquierdo y jodan derecho.
+36 | De pie: parar jodan izquierdo y pinchar chudan derecho. KIAI
+37 | Levantar la rodilla izquierda y parar gedan izquierdo y jodan derecho.
+38 | Avanzar el pie derecho y parar juji uke gedan.
+38 | Vista de frente del movimiento 38.
+39 | Girar hacia el norte y parar juji uke jodan.
+40 | Avanzar el pie derecho y golpear morote shomen.
+41 | Girar hacia atrás y parar gedan barai izquierdo.
+42 | Golpe descendente derecho armando el brazo izquierdo.
+43 | Golpe descendente izquierdo, con el brazo derecho armado.
+44 | Golpe descendente derecho de revés. Posición final: los 2 brazos separados.
+45 | Girar al norte pivotando sobre el pie izquierdo y parar juji uke jodan.
+46 | Retrasar el pie izquierdo y parar juji uke gedan.
+47 | Avanzar el pie izquierdo y parar juji uke jodan.
+48 | Avanzar el pie derecho y golpear morote shomen.
+49 | Dar tres cuartos de vuelta a la izquierda, en kokutsu dachi, y golpear jodan derecho de revés.
+50 | Dar media vuelta a la derecha, en kokutsu dachi, y golpear de revés jodan izquierdo.
+51 | Dar tres cuartos de vuelta a la izquierda saltando y caer con la rodilla izquierda en tierra con doble parada.
+52 | Parar juji uke jodan.
+53 | Golpear morote shomen al levantarse. KIAI
+Fin | Presentar los tan bo. Fin.
+
+@bunkai noburi-ryu
+>Aplicación por parejas de las técnicas del kata. A y B van armados con tan bo.
+4 | Ante un ataque shomen: parar juji uke jodan.
+6 | Avanzar un paso golpeando morote shomen.
+7 | Ante un ataque gedan: parar otoshi uke gedan.
+8 | Responder golpeando shomen con el otro tan bo.
+9 | El adversario golpea gedan: parar otoshi uke gedan.
+10 | Responder golpeando shomen con el otro tan bo.
+11 | Girar de lado golpeando lateralmente con los dos bastones a la altura de la cabeza.
+12 | Encadenar gedan.
+13 | Golpear de nuevo a la altura de la cabeza.
+14 | Ante un ataque lateral chudan: parar con el tan bo izquierdo mientras se golpea shomen con el derecho.
+15 | El adversario golpea gedan: parar con el tan bo derecho.
+16 | Responder golpeando shomen con el tan bo izquierdo.
+29 | Golpear yama zuki avanzando.
+30 (sigue) | Ante un ataque yokomen: parar uchi uke jodan.
+30 (sigue) | Bajar el arma del adversario (comienzo del enrollado).
+30 | Empujar el arma del adversario hacia la izquierda (continuación del enrollado).
+31 | Golpear de revés gedan.
+32 | Encadenar a la cabeza.
+33 | Retrasar el pie derecho golpeando de revés hacia arriba a la cara.
+34 (sigue) | El adversario intenta golpear con el tan bo izquierdo: golpearle la muñeca.
+34 (sigue) | El adversario intenta otro golpe con el tan bo izquierdo: golpearle la muñeca.
+34 | Golpear shomen.
+35 | Ante un ataque gedan: parar gedan barai izquierdo levantando el pie izquierdo.
+36 | El adversario encadena un golpe shomen con el otro tan bo: parar age uke jodan izquierdo pinchando jodan derecho.
+37 | Ante un ataque gedan: parar gedan barai izquierdo levantando el pie izquierdo.
+38 | El adversario encadena otro golpe gedan: parar juji uke gedan.
+39 | Otro adversario situado detrás golpea shomen: volverse parando juji uke jodan.
+40 | Avanzar un paso golpeando morote shomen.
+41 | Ante un ataque por detrás gedan: volverse parando gedan barai izquierdo.
+42 | Responder golpeando shomen derecho.
