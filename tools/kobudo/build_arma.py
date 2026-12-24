@@ -15,7 +15,8 @@ NOMBRE = {'jo': 'Jo', 'sai': 'Sai', 'tonfa': 'Tonfa', 'tan': 'Tan bo'}
 
 def parse(arma):
     katas, bunkai = {}, {}
-    for path in sorted(glob.glob(os.path.join(SRC, arma + '-*.txt'))):
+    for path in sorted(glob.glob(os.path.join(SRC, arma + '-*.txt')),
+                       key=lambda p: (int(re.search(r'-(\d+)', os.path.basename(p)).group(1)), p)):
         cur = None
         for n, raw in enumerate(open(path, encoding='utf-8'), 1):
             line = raw.strip()
