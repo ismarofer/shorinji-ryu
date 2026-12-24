@@ -1,0 +1,78 @@
+@kata shodan | Shodan no sai
+>Primer kata de sai. Trabaja las estocadas <em>nukite</em>, los golpes <em>shomen</em> y <em>yokomen</em> y las paradas básicas. Se estudia con Nidan no sai en un bunkai por parejas.
+Inicio | Posición de partida.
+1 | Avanzar el pie derecho en zenkutsu y estocada nukite chudan derecha.
+2 | Avanzar el pie izquierdo en zenkutsu y estocada nukite chudan izquierda.
+3 | Avanzar el pie derecho en zenkutsu y golpear shomen derecho.
+4 | Retrasar el pie derecho en neko dachi y parar soto uke chudan izquierdo.
+5 | Levantar el pie izquierdo en sagi dachi y parar gedan barai izquierdo.
+6 | Apoyar el pie izquierdo en neko dachi y parar age uke jodan izquierdo.
+7 | Avanzar el pie derecho en zenkutsu y golpear ura yokomen izquierdo.
+8 | Retrasar el pie derecho en neko dachi y parar age uke jodan izquierdo.
+9 | Levantar el pie izquierdo en sagi dachi y parar gedan barai izquierdo.
+10 | Avanzar el pie derecho en zenkutsu y estocada nukite derecha.
+11 | El sai derecho es desviado lateralmente a la izquierda.
+12 | Retrasar el pie derecho en neko dachi y parar soto uke chudan izquierdo.
+13 | Avanzar el pie derecho en zenkutsu y estocada nukite derecha.
+14 | Kamae.
+15 | Avanzar el pie derecho en zenkutsu y golpear yokomen derecho.
+16 | Levantar el pie derecho en sagi dachi y parar gedan barai derecho.
+17 | Apoyar el pie derecho en zenkutsu y golpear yokomen derecho.
+18 | Retrasar el pie derecho en neko dachi y parar soto uke chudan izquierdo.
+19 | Kamae.
+20 | Avanzar el pie derecho en zenkutsu y golpear shomen derecho. KIAI
+Fin | Fin del kata.
+
+@kata nidan | Nidan no sai
+>Segundo kata de sai. Encadena estocadas a distintas alturas y paradas a dos manos (<em>morote uke</em>).
+Inicio | Posición de partida.
+1 | Retrasar el pie izquierdo en neko dachi y parar soto uke chudan derecho.
+2 | Retrasar el pie derecho en neko dachi y parar soto uke chudan izquierdo.
+3 | Avanzar el pie izquierdo a 45° en zenkutsu y parar ura age uke jodan derecho.
+4 | Avanzar el pie derecho en zenkutsu y golpear ura yokomen derecho.
+5 | Estocada nukite gedan derecha.
+6 | Estocada nukite jodan derecha.
+7 | Retrasar el pie derecho en neko dachi y parar soto uke chudan izquierdo.
+8 | Avanzar el pie derecho en zenkutsu y estocada nukite jodan derecha.
+9 | Estocada nukite gedan derecha.
+10 | Parar morote soto uke chudan en neko dachi.
+11 | Enrollar el sai del adversario con el sai izquierdo mientras se arma el derecho.
+12 | Avanzar el pie izquierdo en kake dachi y golpear gyaku yokomen derecho.
+13 | Retrasar el pie izquierdo y parar morote soto uke chudan.
+14 | Kamae.
+15 | Avanzar el pie derecho en zenkutsu y estocada nukite jodan derecha.
+16 | Estocada gyaku nukite gedan izquierda.
+17 | Retrasar el pie izquierdo en neko dachi y parar morote soto uke chudan.
+18 | Avanzar el pie izquierdo en kake dachi y estocada gyaku nukite jodan derecha.
+19 | Kamae.
+20 | Retroceder ligeramente en neko dachi y parar age uke jodan derecho.
+21 | Golpear otoshi chudan derecho.
+22 | Estocada nukite jodan derecha en zenkutsu. KIAI
+Fin | Fin del kata.
+
+@bunkai shodan nidan
+>Por parejas: A hace Shodan no sai y B hace Nidan no sai.
+Inicio | A y B están frente a frente, con los sais al cinto.
+1 | A avanza el pie derecho con estocada nukite chudan derecha. B retrasa el izquierdo y para soto uke derecho.
+2 | A avanza el pie izquierdo con estocada nukite chudan izquierda. B retrasa el derecho y para soto uke izquierdo.
+3 | A avanza el pie derecho golpeando shomen. B esquiva a la izquierda y para ura age uke jodan.
+4 | B avanza el pie derecho golpeando gyaku yokomen derecho. A retrasa el derecho y para soto uke izquierdo.
+5 | B da una estocada nukite gedan derecha. A para gedan barai izquierdo levantando el pie izquierdo.
+6 | B da una estocada nukite jodan derecha. A para age uke jodan izquierdo.
+7 | A avanza el pie derecho y golpea gyaku yokomen derecho. B retrasa el derecho y para soto uke izquierdo.
+8 | B avanza el pie derecho con estocada nukite jodan derecha. A retrasa el derecho y para age uke jodan izquierdo.
+9 | B da una estocada nukite gedan derecha. A para gedan barai izquierdo levantando el pie izquierdo.
+10 | A avanza el pie derecho con estocada nukite jodan derecha. B para morote soto uke jodan.
+11 | B enrolla el sai de A con su sai izquierdo mientras arma el derecho.
+12 | B avanza el pie izquierdo en kake dachi y golpea gyaku yokomen derecho. A retrasa el derecho y para soto uke izquierdo.
+13 | A avanza el pie derecho con estocada nukite jodan derecha. B retrasa el izquierdo y para morote soto uke jodan.
+14 | A y B retroceden un paso y se ponen en guardia.
+15 | A y B avanzan a la vez un paso golpeando yokomen derecho.
+16 | B da una estocada gyaku nukite gedan izquierda. A para gedan barai derecho levantando el pie derecho.
+17 | A apoya el pie derecho delante golpeando yokomen derecho. B para morote soto uke jodan.
+18 | B avanza el pie izquierdo en kake dachi con estocada nukite jodan derecha. A retrasa el derecho y para soto uke jodan izquierdo.
+19 | A y B se ponen en guardia.
+20 | A avanza el pie derecho y golpea shomen derecho. B para age uke jodan derecho.
+21 | B sale de la línea de ataque de A golpeándole la mano.
+22 | B avanza el pie derecho con estocada jodan derecha.
+Fin | Fin del bunkai.
