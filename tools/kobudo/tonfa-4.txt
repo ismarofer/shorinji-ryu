@@ -1,0 +1,190 @@
+@kata chatan-yara | Chatan Yara no tonfa
+>Kata superior de la escuela de Chatan Yara, con golpes a dos manos cruzando y descruzando los brazos y muchos cambios de dirección.
+1 | Posición de partida.
+2 | Parar lentamente morote uchi uke chudan.
+3 | Desplazar el pie izquierdo al noroeste en zenkutsu y parar lentamente morote gedan barai.
+4 | Levantar la rodilla derecha entrechocando los tonfas.
+5 | Apoyar el pie derecho delante en zenkutsu y golpear morote zuki gedan.
+6 | Avanzar el pie izquierdo en zenkutsu y parar gedan izquierda y jodan derecha.
+7 | Invertir las paradas y la posición.
+8 | Erguirse recogiendo el pie izquierdo y parar soto uke chudan derecho.
+9 | Parar uchi uke chudan izquierdo.
+10 | Golpear tsuki chudan derecho.
+11 | Levantar el tonfa derecho.
+12 | Golpear en diagonal hacia abajo.
+13 | Levantar el tonfa derecho.
+14 | Golpear de revés en diagonal hacia abajo.
+15 | Levantar el tonfa derecho.
+16 | Golpear hacia abajo levantando el pie derecho.
+17 | Recoger el tonfa derecho.
+18 | Apoyar el pie derecho y golpear tsuki chudan derecho.
+19 | Desplazar lateralmente el pie izquierdo en zenkutsu y parar gedan derecha y jodan izquierda.
+20 | Erguirse recogiendo el pie izquierdo y parar soto uke chudan izquierdo.
+21 | Parar uchi uke chudan derecho.
+22 | Golpear tsuki chudan izquierdo.
+23 | Levantar el tonfa izquierdo.
+24 | Golpear en diagonal hacia abajo.
+25 | Levantar el tonfa izquierdo.
+26 | Golpear de revés en diagonal hacia abajo.
+27 | Levantar el tonfa izquierdo.
+28 | Golpear hacia abajo levantando el pie izquierdo.
+29 | Recoger el tonfa izquierdo.
+30 | Apoyar el pie izquierdo y golpear tsuki chudan izquierdo.
+31 | Avanzar el pie derecho en zenkutsu y golpear tsuki chudan derecho.
+32 | Golpear gyaku zuki chudan izquierdo.
+33 | Golpear tsuki chudan derecho.
+34 | Levantar el tonfa derecho.
+35 | Golpear en diagonal hacia abajo.
+36 | Levantar el tonfa derecho.
+37 | Golpear de revés en diagonal hacia abajo.
+38 | Golpear age uchi gedan.
+39 | Levantar el tonfa derecho.
+40 | Golpear otoshi jodan derecho.
+41 | Abrir lateralmente el tonfa derecho.
+42 | Golpear yokomen derecho y continuar el movimiento lateral del tonfa.
+43 | Golpear ura jodan derecho y continuar el movimiento lateral del tonfa.
+44 | Recoger el tonfa derecho.
+45 | Avanzar el pie izquierdo en zenkutsu y golpear tsuki chudan izquierdo.
+46 | Levantar el tonfa izquierdo.
+47 | Golpear en diagonal hacia abajo.
+48 | Levantar el tonfa izquierdo.
+49 | Golpear de revés en diagonal hacia abajo.
+50 | Golpear age uchi gedan.
+51 | Levantar el tonfa izquierdo.
+52 | Golpear otoshi jodan izquierdo.
+53 | Abrir lateralmente el tonfa izquierdo.
+54 | Golpear yokomen izquierdo y continuar el movimiento lateral del tonfa.
+55 | Golpear ura jodan izquierdo y continuar el movimiento lateral del tonfa.
+56 | Recoger el tonfa izquierdo.
+57 | Levantar la rodilla derecha entrechocando los tonfas.
+58 | Apoyar el pie derecho en zenkutsu y golpear morote zuki gedan.
+59 | Levantar los tonfas.
+60 | Golpear en diagonal hacia abajo y continuar el movimiento de los tonfas cruzando los brazos.
+61 | Levantar los tonfas.
+62 | Golpear en diagonal hacia abajo descruzando los brazos.
+63 | Golpear morote age uchi gedan.
+64 | Levantar los tonfas.
+65 | Golpear morote otoshi jodan.
+66 | Girar al sur en zenkutsu y parar morote gedan barai a la izquierda.
+67 | Invertir la parada y la posición.
+68 | Acercar el pie izquierdo y retrasar el derecho en zenkutsu recogiendo los tonfas.
+69 | Golpear morote zuki chudan.
+70 | Levantar la rodilla derecha entrechocando los tonfas.
+71 | Apoyar el pie derecho en zenkutsu y golpear morote zuki gedan.
+72 | Abrir los tonfas.
+73 | Golpear en diagonal hacia abajo y continuar el movimiento cruzando los brazos.
+74 | Levantar los tonfas con los brazos cruzados.
+75 | Golpear en diagonal hacia abajo descruzando los brazos.
+76 | Golpear morote age uchi gedan.
+77 | Levantar los tonfas.
+78 | Golpear morote otoshi jodan.
+79 | Abrir los tonfas.
+80 | Golpear morote yokomen y continuar el movimiento lateral cruzando los brazos.
+81 | Golpear morote ura jodan descruzando los brazos y continuar el movimiento lateral de los tonfas.
+82 | Recoger los tonfas.
+83 | Avanzar el pie izquierdo a 45° a la izquierda y parar age uke jodan izquierdo.
+84 | Golpear gyaku zuki chudan derecho.
+85 | Desplazar el pie derecho a la derecha en zenkutsu y parar age uke derecho.
+86 | Golpear gyaku zuki chudan izquierdo.
+87 | Avanzar el pie izquierdo al sur en zenkutsu y parar age uke jodan izquierdo.
+88 | Golpear gyaku zuki chudan derecho.
+89 | Golpear tsuki chudan izquierdo.
+90 | Golpear gyaku zuki chudan derecho.
+91 | Levantar la rodilla derecha entrechocando los tonfas.
+92 | Apoyar el pie derecho en zenkutsu y golpear morote zuki gedan.
+93 | Abrir los tonfas.
+94 | Golpear en diagonal hacia abajo y continuar el movimiento cruzando los brazos.
+95 | Subir los tonfas con los brazos cruzados.
+96 | Golpear en diagonal hacia abajo descruzando los brazos.
+97 | Golpear morote age uchi gedan.
+98 | Levantar los tonfas.
+99 | Golpear morote otoshi jodan.
+100 | Abrir los tonfas.
+101 | Golpear morote yokomen y continuar el movimiento cruzando los brazos.
+102 | Golpear morote ura jodan descruzando los brazos.
+103 | Recoger los tonfas.
+104 | Girar al norte parando jodan derecha y gedan izquierda, con el pie izquierdo levantado.
+105 | Invertir las paradas y la posición.
+106 | Apoyar el pie derecho, erguido, con los tonfas en alto.
+107 | Golpear morote otoshi jodan. KIAI
+108 | Avanzar el pie izquierdo a 45° a la izquierda parando jodan izquierda y golpeando yokomen derecho.
+109 | Tirar del tonfa derecho hacia sí.
+110 | Girar a la derecha hacia el nordeste y parar jodan derecha golpeando yokomen izquierdo.
+111 | Tirar del tonfa izquierdo hacia sí.
+112 | Girar al norte y parar jodan izquierda golpeando yokomen derecho.
+113 | Tirar del tonfa derecho hacia sí.
+114 | Avanzar el pie derecho junto al izquierdo levantando los tonfas.
+115 | Golpear morote otoshi jodan.
+116 | Levantar la rodilla derecha cruzando los tonfas sobre la cabeza.
+117 | Apoyar el pie derecho bajando los tonfas a los lados. KIAI
+118 | Girar a la izquierda desplazando el pie derecho, con los brazos cruzados.
+119 | Seguir girando a la izquierda.
+120 | Retrasar el pie derecho en zenkutsu y parar gedan izquierda y jodan derecha.
+121 | Retrasar el pie izquierdo junto al derecho, con los tonfas en alto.
+122 | Golpear morote otoshi jodan.
+123 | Levantar la rodilla derecha cruzando los tonfas sobre la cabeza.
+124 | Apoyar el pie derecho detrás bajando los tonfas a los lados.
+125 | Levantar la rodilla izquierda cruzando los tonfas sobre la cabeza.
+126 | Apoyar el pie izquierdo detrás bajando los tonfas a los lados.
+127 | Repetir el movimiento 123.
+128 | Repetir el movimiento 124.
+129 | Avanzar el pie derecho junto al izquierdo levantando los tonfas.
+130 | Golpear morote otoshi jodan. KIAI
+131 | Girar los tonfas con los mangos hacia dentro.
+132 | Girar los tonfas con los mangos hacia fuera.
+133 | Soltar los tonfas y volver a cogerlos por los mangos.
+134 | Abrir los tonfas.
+135 | Golpear morote yokomen y continuar el movimiento cruzando los brazos.
+136 | Subir los tonfas.
+137 | Bajar los tonfas descruzando los brazos.
+138 | Golpear morote age uchi gedan.
+139 | Levantar los tonfas.
+140 | Golpear morote otoshi jodan.
+141 | Recoger los tonfas.
+142 | Separar lateralmente los tonfas.
+Fin | Fin del kata.
+
+@bunkai chatan-yara
+>Aplicación por parejas de las técnicas del kata. A y B van armados con tonfas.
+3 | Ante un ataque gedan, esquivar a la izquierda parando morote gedan barai.
+4 | Dar un rodillazo golpeando la cabeza con los dos tonfas.
+5 | Encadenar morote zuki gedan.
+7 | Ante un ataque gedan, esquivar parando gedan barai derecho.
+8 | El adversario encadena tsuki chudan: erguirse parando soto uke chudan derecho.
+9 | El adversario encadena gyaku zuki chudan: parar uchi uke chudan izquierdo.
+10 | Golpear tsuki derecho.
+11 | Levantar el tonfa derecho.
+12 | Golpe descendente a la cabeza.
+13 | Levantar el tonfa derecho.
+14 | Golpe descendente de revés a la cabeza.
+15 | Levantar el tonfa derecho.
+16 | El adversario golpea gedan: golpear su brazo levantando el pie derecho.
+18 | Contraatacar golpeando tsuki chudan derecho.
+31 | Ante un ataque chudan, salir de la línea del ataque golpeando tsuki chudan derecho.
+32 | Encadenar gyaku zuki chudan izquierdo.
+33 | Encadenar tsuki chudan derecho.
+34 | Levantar el tonfa derecho.
+35 | Golpe descendente en diagonal a la cabeza.
+36 | Levantar el tonfa derecho.
+37 | Golpe descendente en diagonal a la cabeza.
+38 | Encadenar age uchi gedan derecho.
+39 | Levantar el tonfa derecho.
+40 | Golpear otoshi jodan derecho.
+41 | Abrir el tonfa derecho.
+42 | Golpear yokomen derecho.
+42 (sigue) | Continuar el movimiento lateral del tonfa derecho.
+43 | Golpear de revés jodan derecho.
+105 | Ante un ataque gedan, parar gedan barai derecho levantando el pie derecho.
+107 | Contraatacar golpeando morote otoshi jodan.
+112 | Ante un ataque jodan, parar age uke jodan izquierdo golpeando yokomen derecho. Los tonfas se sujetan por la parte trasera.
+113 | Poner el tonfa derecho detrás del cuello del adversario y tirar con fuerza hacia sí.
+115 | Encadenar morote otoshi jodan.
+116 | Dar un rodillazo poniendo los tonfas en tijera en el cuello del adversario.
+117 | Bajar bruscamente los tonfas para desequilibrar al adversario.
+131 | Golpear morote yokomen con los mangos.
+134 | Abrir los tonfas.
+135 | Doble golpe en diagonal hacia abajo.
+136 | Levantar los tonfas.
+137 | Doble golpe de revés hacia abajo.
+138 | Golpear morote age uchi gedan.
+140 | Golpear morote otoshi jodan.
