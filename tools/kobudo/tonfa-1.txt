@@ -1,0 +1,81 @@
+@kata shodan | Shodan no tonfa
+>Primer kata de tonfa. Trabaja los golpes <em>yoko</em>, <em>otoshi</em> y <em>yokomen</em> y las paradas básicas. Se estudia con Nidan en un bunkai por parejas.
+1 | Posición de partida.
+2 | Kamae.
+3 | Avanzar el pie derecho en zenkutsu y golpear yoko chudan derecho.
+4 | Avanzar el pie izquierdo en zenkutsu y golpear yoko chudan izquierdo.
+5 | Avanzar el pie derecho en zenkutsu y golpear otoshi jodan derecho.
+6 | Retrasar el pie derecho en neko dachi y parar soto uke chudan izquierdo.
+7 | Parar gedan barai izquierdo levantando el pie izquierdo.
+8 | Parar age uke jodan izquierdo.
+9 | Avanzar el pie derecho en zenkutsu y golpear ura tettsui derecho.
+10 | Retrasar el pie derecho en neko dachi y parar age uke jodan izquierdo.
+11 | Parar gedan barai izquierdo levantando el pie izquierdo.
+12 | Avanzar el pie derecho en zenkutsu y golpear yoko chudan derecho.
+13 | El tonfa es desviado a la izquierda.
+14 | Retrasar el pie derecho en neko dachi y parar soto uke jodan izquierdo.
+15 | Avanzar el pie derecho en zenkutsu y golpear yokomen derecho.
+16 | Kamae.
+17 | Avanzar el pie derecho en zenkutsu y golpear yokomen derecho.
+18 | Parar gedan barai derecho levantando el pie derecho.
+19 | Avanzar el pie derecho en zenkutsu y golpear yokomen derecho.
+20 | Retrasar el pie derecho en neko dachi y parar soto uke jodan izquierdo.
+21 | Kamae.
+22 | Avanzar el pie derecho en zenkutsu y golpear yokomen derecho. KIAI
+Fin | Fin del kata.
+
+@kata nidan | Nidan no tonfa
+>Segundo kata de tonfa. Introduce las paradas a dos manos (<em>morote uke</em>), el enrollado del arma contraria y la estocada <em>nukite</em>.
+1 | Posición de partida.
+2 | Kamae.
+3 | Parar soto uke chudan derecho en neko dachi.
+4 | Retrasar el pie derecho en neko dachi y parar soto uke chudan izquierdo.
+5 | Avanzar el pie izquierdo en diagonal y parar age uke jodan derecho.
+6 | Avanzar el pie derecho en zenkutsu y golpear gyaku yoko chudan izquierdo.
+7 | Golpear yoko gedan derecho.
+8 | Golpear otoshi jodan derecho.
+9 | Retrasar el pie derecho en neko dachi y parar soto uke izquierdo.
+10 | Avanzar el pie derecho en zenkutsu y golpear otoshi jodan derecho.
+11 | Golpear yoko gedan derecho.
+12 | Parar morote soto uke chudan.
+13 | Enrollar el tonfa del adversario con el tonfa izquierdo, con el derecho armado.
+14 | Avanzar el pie izquierdo en kake dachi y golpear ura tettsui derecho.
+15 | Retrasar el pie izquierdo en zenkutsu y parar morote soto uke.
+16 | Kamae.
+17 | Avanzar el pie derecho en zenkutsu y golpear yokomen derecho.
+18 | Golpear ura tettsui gedan derecho.
+19 | Parar morote soto uke jodan.
+20 | Avanzar el pie izquierdo en kake dachi y punzar jodan derecho.
+21 | Kamae.
+22 | Parar age uke jodan izquierdo.
+23 | Avanzar el pie derecho en zenkutsu y golpear tsuki jodan derecho. KIAI
+Fin | Fin del kata.
+
+@bunkai shodan nidan
+>Por parejas: A hace Shodan no tonfa y B hace Nidan no tonfa.
+Inicio | A y B están frente a frente.
+· | Se saludan.
+1 | Y vuelven a la posición de espera.
+2 | Se ponen en guardia.
+3 | A avanza un paso golpeando yoko chudan derecho. B para soto uke chudan derecho.
+4 | A avanza el pie izquierdo golpeando yoko chudan. B retrasa el pie derecho y para soto uke chudan izquierdo.
+5 | A avanza el pie derecho golpeando otoshi jodan derecho. B esquiva a la izquierda parando gyaku age uke jodan derecho.
+6 | B avanza el pie derecho golpeando gyaku yoko chudan izquierdo. A retrasa el pie derecho y para soto uke chudan izquierdo.
+7 | B golpea yoko gedan derecho. A para gedan barai izquierdo levantando el pie izquierdo.
+8 | B golpea otoshi jodan derecho. A para age uke jodan izquierdo.
+9 | A avanza el pie derecho y golpea ura tettsui chudan derecho. B retrasa el pie derecho y para soto uke chudan izquierdo.
+10 | B avanza el pie derecho y golpea otoshi jodan. A retrasa el pie derecho y para age uke jodan izquierdo.
+11 | B golpea yoko gedan derecho. A para gedan barai izquierdo levantando el pie izquierdo.
+12 | A avanza el pie derecho y golpea yoko chudan. B para morote soto uke chudan.
+13 | B, con el tonfa izquierdo, enrolla el tonfa de A mientras arma el derecho. El tonfa derecho de A queda desviado a la izquierda.
+14 | B avanza el pie izquierdo en kake dachi y golpea ura tettsui derecho. A retrasa el pie derecho y para soto uke izquierdo.
+15 | A avanza el pie derecho y golpea yokomen derecho. B retrasa el pie izquierdo y para morote soto uke.
+16 | Kamae.
+17 | A y B avanzan el pie derecho golpeando yokomen derecho.
+18 | B golpea gedan derecho. A para gedan barai derecho levantando el pie derecho.
+19 | A avanza el pie derecho y golpea yokomen derecho. B para morote soto uke jodan.
+20 | B avanza el pie izquierdo en kake dachi y golpea ura otoshi jodan derecho. A retrasa el pie derecho y para soto uke izquierdo.
+21 | Kamae.
+22 | A avanza el pie derecho y golpea otoshi jodan derecho con KIAI. B para age uke jodan izquierdo.
+23 | B avanza el pie derecho y golpea tsuki jodan derecho. KIAI
+Fin | Fin del bunkai.

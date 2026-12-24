@@ -1,6 +1,6 @@
 /* Service worker: la carcasa y los índices se precargan; el resto (katas y capítulos, ~66 MB en total)
    se guarda al visitarlo y se sirve de la caché, refrescándose en segundo plano. */
-const VERSION = 'v85';
+const VERSION = 'v86';
 const SHELL = `shell-${VERSION}`, RUNTIME = `runtime-${VERSION}`;
 const PRECACHE = ['./', 'index.html', 'karate.css', 'karate.js', 'site.css', 'site.js', 'tecnica.css', 'tecnica.js', 'manifest.webmanifest', 'data/index.json', 'data/search.json',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
