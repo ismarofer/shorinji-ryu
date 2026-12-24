@@ -1,0 +1,220 @@
+@kata oyadomari | Oyadomari no sai
+Inicio | Posición de partida.
+2 | Presentar los sais.
+3 | Separar los sais.
+4 | Parar morote uchi uke chudan.
+5 | Avanzar el pie izquierdo al noroeste en zenkutsu y parar morote gedan barai.
+6 | Retrasar el pie izquierdo en zenkutsu y parar juji uke jodan.
+7 | Levantar los sais.
+8 | Golpear morote jodan.
+9 | Girar a la izquierda parando age uke jodan izquierdo.
+10 | Avanzar el pie derecho parando age uke jodan derecho.
+11 | Avanzar el pie izquierdo parando age uke jodan izquierdo.
+12 | Avanzar el pie derecho golpeando shomen derecho.
+13 | Avanzar el pie izquierdo golpeando shomen izquierdo.
+14 | Avanzar el pie derecho golpeando shomen derecho.
+15 | De pie, retrasando el pie derecho, golpear tsuki chudan izquierdo.
+16 | Avanzar el pie derecho golpeando tsuki chudan derecho.
+17 | En neko dachi, parar morote uchi uke chudan.
+18 | En zenkutsu, golpear morote zuki chudan.
+19 | En neko dachi, armar los sais.
+20 | En zenkutsu, golpear morote zuki jodan.
+21 | Parar juji uke jodan.
+22 | Golpear morote shomen.
+23 | Girar a la izquierda parando age uke jodan izquierdo.
+24 | Avanzar el pie derecho parando age uke jodan derecho.
+25 | Avanzar el pie izquierdo parando age uke jodan izquierdo.
+26 | Avanzar el pie derecho golpeando shomen derecho.
+27 | Avanzar el pie izquierdo golpeando shomen izquierdo.
+28 | Avanzar el pie derecho golpeando shomen derecho.
+29 | Retrasar el pie derecho, de pie, golpeando tsuki chudan izquierdo.
+30 | Avanzar el pie derecho en zenkutsu golpeando tsuki chudan derecho.
+31 | En neko dachi, parar morote uchi uke chudan.
+32 | En zenkutsu, golpear morote zuki chudan.
+33 | En neko dachi, armar los sais.
+34 | En zenkutsu, golpear morote zuki jodan.
+35 | Parar juji uke jodan.
+36 | Golpear morote shomen.
+37 | Girar a la izquierda parando age uke jodan izquierdo.
+38 | Avanzar el pie derecho parando age uke jodan derecho.
+39 | Avanzar el pie izquierdo parando age uke jodan izquierdo.
+40 | Avanzar el pie derecho golpeando shomen derecho.
+41 | Avanzar el pie izquierdo golpeando shomen izquierdo.
+42 | Avanzar el pie derecho golpeando shomen derecho.
+43 | Retrasar el pie derecho, de pie, golpeando tsuki chudan izquierdo.
+44 | Avanzar el pie derecho en zenkutsu golpeando tsuki chudan derecho.
+45 | En neko dachi, parar morote uchi uke chudan.
+46 | En zenkutsu, golpear morote zuki chudan.
+47 | En neko dachi, armar los sais.
+48 | En zenkutsu, golpear morote zuki chudan.
+49 | Parar juji uke jodan.
+50 | Golpear morote shomen.
+51 | Girar a la izquierda parando age uke jodan izquierdo.
+52 | Avanzar el pie derecho en zenkutsu y golpear shomen derecho.
+53 | Avanzar el pie izquierdo en zenkutsu y golpear shomen izquierdo.
+54 | Avanzar el pie derecho en zenkutsu y golpear shomen derecho.
+55 | En neko dachi, parar morote uchi uke chudan.
+56 | Levantar el pie derecho armando los sais.
+57 | Golpear morote zuki chudan.
+58 | Levantar el pie derecho armando los sais.
+59 | Golpear morote zuki jodan.
+60 | Levantar el pie derecho armando los sais, con las puntas fuera.
+61 | Parar juji uke jodan.
+62 | Levantar los sais.
+63 | Golpear morote shomen.
+64 | Girarse hacia atrás parando age uke jodan izquierdo.
+65 | Avanzar el pie derecho parando juji uke jodan.
+66 | Golpear morote shomen.
+67 | En neko dachi, parar morote uchi uke chudan.
+68 | En zenkutsu, golpear morote zuki chudan.
+69 | En neko dachi, armar los sais.
+70 | En zenkutsu, golpear morote zuki jodan.
+71 | Dar una vuelta completa a la derecha y parar gedan barai derecho en sagi dachi.
+72 | Separar lentamente los sais.
+73 | Estocada morote gedan. KIAI
+74 | Parar morote uchi uke chudan.
+75 | Dar una vuelta completa a la derecha y parar morote soto uke chudan.
+76 | Poner el sai derecho vertical y el izquierdo al hombro.
+77 | Llevar el sai izquierdo al centro del sai derecho.
+78 | De pie, avanzando el pie derecho, estocada nukite derecha.
+79 | Retrasar el pie derecho parando age uke jodan izquierdo.
+80 | Golpear shomen derecho. KIAI
+81 | De pie, cruzando los sais delante.
+82 | Mostrar los sais.
+83 | Reunir los sais en la mano derecha.
+Fin | Fin del kata.
+
+@bunkai oyadomari
+>Aplicaciones de los movimientos del kata. El número de cada foto indica el movimiento al que corresponde.
+5 | Ante una estocada gedan: esquivar parando morote gedan barai.
+6 | El adversario golpea shomen: parar juji uke jodan.
+8 | Golpear morote jodan.
+11 | Ante un ataque jodan: parar age uke jodan izquierdo.
+12a | El adversario pica nukite: parar ura uke derecho (igual en el movimiento 14).
+12b | Replicar golpeando shomen derecho (igual en el movimiento 14).
+13a | Como el 12a, con el sai izquierdo.
+13b | Como el 12b, con el sai izquierdo.
+15 | Golpear tsuki jodan izquierdo.
+16 | Golpear tsuki chudan derecho.
+17 | Ante un ataque morote zuki: parar morote uchi uke con los pomos.
+18 | Golpear morote zuki chudan.
+19 | Golpear kin geri derecho armando los sais.
+20 | Golpear morote zuki jodan.
+21 | El adversario golpea shomen: parar juji uke jodan.
+22 | Golpear morote jodan.
+71 | Ante una estocada gedan: parar gedan barai derecho levantando el pie derecho.
+72 | Replicar golpeando shomen derecho.
+73 | Golpear morote zuki jodan mientras cae el adversario.
+76 | Ante una estocada chudan: parar uchi uke chudan izquierdo.
+78 | Estocada al cuello.
+
+@kata sakugawa | Sakugawa no sai
+Inicio | Posición de partida.
+2 | Presentar los sais.
+3 | Separar los sais.
+4 | Parar morote uchi uke chudan.
+5 | Avanzar el pie izquierdo al noroeste en zenkutsu y parar morote gedan barai.
+6 | Retrasar el pie izquierdo en zenkutsu y parar juji uke jodan.
+7 | Levantar los sais.
+8 | Golpear morote jodan.
+9 | Avanzar el pie izquierdo parando age uke jodan izquierdo.
+10 | Parar gyaku age uke jodan derecho.
+11 | Parar age uke jodan izquierdo.
+12 | Avanzar el pie derecho en zenkutsu y golpear tsuki chudan derecho.
+13 | Avanzar el pie izquierdo en zenkutsu y golpear tsuki chudan izquierdo.
+14 | En neko dachi, parar morote uchi uke chudan.
+15 | Armar los sais.
+16 | Golpear morote zuki chudan.
+17 | Armar los sais.
+18 | Golpear morote zuki jodan.
+19 | Parar juji uke jodan.
+20 | Avanzar el pie derecho golpeando morote shomen.
+21 | Golpear morote ura gedan.
+22 | Girarse hacia atrás, con los sais fuera.
+23 | Avanzar el pie derecho en sanchin.
+24 | Avanzar el pie izquierdo en sanchin.
+25a | Avanzar el pie derecho en zenkutsu y estocada morote chudan.
+25b | La misma posición vista de frente.
+26 | Girarse hacia el norte con doble parada: jodan izquierda y gedan derecha.
+27 | Girar a la izquierda golpeando de revés jodan izquierdo.
+28 | En neko dachi, parar soto uke chudan izquierdo.
+29 | Parar uchi uke chudan izquierdo.
+30 | Parar soto uke chudan izquierdo.
+31 | Parar uchi uke chudan izquierdo.
+32 | Parar soto uke chudan izquierdo.
+33 | Parar uchi uke chudan izquierdo.
+34 | En zenkutsu, parar gedan barai izquierdo.
+35 | Golpear gyaku zuki chudan derecho.
+36 | Golpear tsuki chudan izquierdo.
+37 | Girar a la derecha con doble parada: gedan izquierda y jodan derecha.
+38 | Girar a la derecha golpeando de revés jodan derecho.
+39 | En neko dachi, parar soto uke chudan derecho.
+40 | Parar uchi uke chudan derecho.
+41 | Parar soto uke chudan derecho.
+42 | Parar uchi uke chudan derecho.
+43 | Parar soto uke chudan derecho.
+44 | Parar uchi uke chudan derecho.
+45 | En zenkutsu, parar gedan barai derecho.
+46 | Golpear gyaku zuki chudan izquierdo.
+47 | Golpear tsuki chudan derecho.
+48 | De pie mirando al norte, ocultar los sais.
+49 | Avanzar el pie derecho parando juji uke gedan.
+50 | Avanzar el pie izquierdo golpeando morote shomen.
+51 | Dar una vuelta completa a la derecha y parar gedan barai derecho levantando el pie derecho.
+52 | Apoyar el pie derecho en kiba dachi golpeando lateralmente con los dos sais.
+53 | Levantar el pie derecho parando morote gedan barai.
+54 | En neko dachi, parar soto uke chudan izquierdo.
+55 | Retrasar el pie izquierdo parando soto uke chudan derecho.
+56 | Retrasar el pie derecho parando soto uke chudan izquierdo.
+57 | Avanzar el pie derecho golpeando morote zuki jodan.
+58 | Avanzar el pie izquierdo levantando el sai.
+59 | Golpear shomen derecho en kake dachi. KIAI
+60 | Retrasar el pie derecho en kiba dachi y separar lateralmente los sais.
+61 | Estocada morote gedan.
+62 | Saltar.
+63 | Caer en kokutsu, con el sai izquierdo vertical y el derecho al hombro.
+64 | Llevar el sai derecho al centro del sai izquierdo.
+65 | De pie, avanzando el pie derecho, estocada con el sai derecho.
+66 | Retrasar el pie derecho en zenkutsu y parar gedan barai izquierdo.
+67 | Coger el sai derecho por el centro.
+68 | Golpear shomen derecho. KIAI
+69 | De pie, cruzando los sais delante.
+70 | Mostrar los sais.
+71 | Reunir los sais en la mano derecha.
+Fin | Fin del kata.
+
+@bunkai sakugawa
+>Aplicaciones de los movimientos del kata. El número de cada foto indica el movimiento al que corresponde.
+5 | Ante una estocada gedan: esquivar parando morote gedan barai.
+6 | El adversario golpea shomen: parar juji uke jodan.
+8 | Golpear morote jodan.
+9 | Ante un ataque jodan: parar age uke jodan izquierdo.
+12 | Golpear tsuki chudan derecho.
+13a | Golpear tsuki chudan izquierdo.
+13b | Golpear tsuki chudan derecho.
+14 | Ante un ataque morote zuki: parar morote uchi uke con los pomos.
+16 | Golpear morote zuki chudan.
+17 | Golpear kin geri derecho armando los sais.
+18 | Golpear morote zuki jodan.
+19 | El adversario golpea shomen: parar juji uke jodan.
+20 | Golpear morote jodan.
+38 | Golpear de revés jodan derecho.
+39 | El adversario golpea tsuki chudan: parar soto uke chudan derecho (igual en 41 y 43).
+40 | El adversario encadena gyaku zuki chudan: parar uchi uke con el mismo sai (igual en 42 y 44).
+45 | El adversario pica gedan: parar gedan barai derecho.
+46 | Replicar golpeando gyaku zuki chudan izquierdo.
+47 | Encadenar tsuki chudan derecho.
+51 | Ante una estocada gedan: parar gedan barai derecho levantando el pie derecho.
+52 | Replicar golpeando shomen derecho.
+53 | Estocada morote gedan.
+55 | Esquivar un golpe gedan golpeando a la cabeza con la guarda junto al pomo.
+56 | Ante un ataque bajo: esquivar a la izquierda golpeando jodan con la guarda.
+57 | El adversario se levanta y retrocede: golpear morote zuki jodan.
+59 | Golpear shomen derecho.
+58 | Ante una estocada gedan: levantar el pie adelantado para evitarla.
+61 | Con el adversario en el suelo, golpear morote zuki gedan.
+63 | Ante una estocada chudan: parar uchi uke chudan izquierdo.
+65 | Estocada al cuello.
+66 | Ante una estocada gedan: parar gedan barai izquierdo.
+68a | Armar el sai derecho levantándolo.
+68b | Golpear jodan con la guarda del sai derecho; si el adversario retrocede, avanzar el pie derecho.
