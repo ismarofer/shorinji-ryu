@@ -6,7 +6,7 @@ body{background:radial-gradient(1200px 420px at 50% -80px,color-mix(in srgb,var(
 .top{background:color-mix(in srgb,var(--sheet) 90%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 .brand{display:flex;align-items:center;gap:9px}
 .brand::before{content:"少";display:grid;place-items:center;width:30px;height:30px;border-radius:7px;background:var(--accent);color:var(--sheet);font-size:17px;line-height:1}
-.mi{border-bottom:0;border-radius:99px;padding:7px 14px}
+.mi{white-space:nowrap;border-bottom:0;border-radius:99px;padding:7px 14px}
 .mi[aria-expanded="true"]{background:color-mix(in srgb,var(--accent) 12%,transparent)}
 .mi.here{background:color-mix(in srgb,var(--accent) 12%,transparent)}
 .panel{box-shadow:0 22px 44px rgba(10,14,25,.16);border-radius:0 0 18px 18px}
@@ -22,7 +22,7 @@ body{background:radial-gradient(1200px 420px at 50% -80px,color-mix(in srgb,var(
 .home-hero .tag{margin:0 0 26px;font-family:var(--f-display);font-size:clamp(16px,2.6vw,21px);color:var(--muted)}
 .home-hero .hero{margin:0 auto}
 .hero .searchbox input{box-shadow:0 10px 30px rgba(10,14,25,.09)}
-.doors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:40px}
+.doors{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-bottom:40px}
 .doors a{display:flex;flex-direction:column;gap:6px;position:relative;overflow:hidden;padding:22px 20px 18px;background:var(--sheet);border:1px solid var(--line);border-radius:18px;text-decoration:none;color:var(--ink);transition:transform .18s,box-shadow .18s,border-color .18s}
 .doors a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:var(--accent);transform:scaleX(.18);transform-origin:left;transition:transform .25s}
 .doors a:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 16px 34px rgba(10,14,25,.12)}
@@ -113,3 +113,4 @@ button.b.primary{background:var(--accent);border-color:var(--accent);color:var(-
 @media (prefers-reduced-motion:reduce){.doors a,.kcard,.grid .step,.doors a::after{transition:none}}
 .controls button.b{justify-content:center;text-align:center}
 .prose.tx{margin-top:22px}
+.tabs[hidden]{display:none}
