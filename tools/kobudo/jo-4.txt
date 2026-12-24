@@ -1,0 +1,198 @@
+@kata noburi-sho | Noburi no jo sho
+>Kata largo en la versión menor (<em>sho</em>), con molinetes en «8», golpes circulares por encima de la cabeza, estocadas en <em>kake dachi</em> y un salto.
+Inicio | Salida.
+1 | Abrir el pie izquierdo poniendo el jo en vertical, con la mano izquierda encima.
+2 | Avanzar el pie derecho lanzando arena hacia delante.
+3 | Avanzar el pie derecho y golpear gyaku yokomen.
+4 | Golpear yoko gedan.
+5 | Erguirse retrasando el pie derecho, con el jo al costado.
+6 | Empujar el jo lateralmente con el pie derecho.
+7 | Girar hacia el oeste levantando la rodilla izquierda, con el jo apuntando al oeste.
+8 | Apoyar el pie izquierdo y golpear gyaku tsuki chudan derecho.
+9 | Avanzar el pie derecho hacia el norte y parar tate uke chudan.
+10 | Golpear shomen.
+11 | Armar el jo.
+12 | Avanzar el pie izquierdo en kake dachi con estocada jodan.
+13 | Armar el jo.
+14 | Avanzar el pie derecho en zenkutsu con estocada jodan.
+15 | Armar el jo.
+16 | Avanzar el pie izquierdo en kake dachi con estocada jodan.
+17 | Retrasar el pie izquierdo trazando un círculo con el jo.
+18 | Retrasar el pie derecho trazando un círculo con el jo.
+19 | Retrasar el pie izquierdo trazando un círculo con el jo.
+20 | Armar el jo.
+21 | Avanzar el pie izquierdo en kake dachi con estocada jodan.
+22 | Armar el jo.
+23 | Dar media vuelta hacia la izquierda.
+24 | Golpear ushiro tsuki chudan en zenkutsu.
+25 | Girar hacia el sur con el jo levantado por encima de la cabeza.
+26 | Estocada jodan.
+27 | Avanzar el pie derecho golpeando shomen.
+28 | Armar el jo.
+29 | Avanzar el pie izquierdo en kake dachi con estocada jodan.
+30 | Armar el jo.
+31 | Dar media vuelta hacia la izquierda.
+32 | Golpear ushiro tsuki chudan en zenkutsu.
+33 | Sujetar el jo por el centro y golpear en «8».
+34 | Segundo golpe en «8».
+35 | Tercer golpe en «8».
+36 | Girar hacia el oeste en neko dachi, con el jo detrás de la espalda y la mano izquierda delante.
+37 | Parar tate uke chudan izquierdo.
+38 | Golpear shomen izquierdo.
+39 | Armar el jo.
+40 | Golpear tate gaeshi chudan.
+41 | Golpear shomen.
+42 | Armar el jo.
+43 | Golpear yoko gaeshi chudan.
+44 | Golpear yokomen izquierdo.
+45 | Armar el jo levantando el pie adelantado.
+46 | Apoyar el pie en kake dachi con estocada jodan.
+47 | Parar uchi uke chudan.
+48 | Girar hacia el este y parar tate uke chudan.
+49 | Golpear shomen derecho.
+50 | Armar el jo.
+51 | Golpear tate gaeshi chudan.
+52 | Golpear shomen.
+53 | Armar el jo.
+54 | Golpear gaeshi jodan izquierdo.
+55 | Golpear yokomen derecho.
+56 | Armar el jo levantando el pie adelantado.
+57 | Estocada jodan en kake dachi.
+58 | Parar uchi uke chudan.
+59 | Girar un cuarto de vuelta hacia la izquierda.
+60 | Estocada ushiro tsuki chudan hacia el sur, en zenkutsu.
+61 | Girar hacia el norte armando el jo.
+62 | Avanzar el pie izquierdo en kiba dachi y golpear yoko gaeshi chudan izquierdo.
+63 | Avanzar el pie derecho en kiba dachi y golpear yoko gaeshi chudan derecho.
+64 | Girar hacia el sur golpeando gyaku yokomen derecho.
+65 | Tomar el jo en la mano derecha y voltearlo por encima de la cabeza.
+66 | Seguir volteándolo; son tres vueltas.
+67 | Golpear mawashi jodan derecho con una mano.
+68 | Armar el jo.
+69 | Estocada jodan en kake dachi.
+70 | Dar media vuelta hacia la izquierda.
+71 | Golpear ushiro tsuki chudan.
+72 | Girar hacia el norte y golpear en «8».
+73 | Segundo golpe en «8».
+74 | Tercer golpe en «8».
+75 | Tomar el jo en la mano derecha, detrás de la espalda.
+76 | Golpear con la rodilla izquierda contra la mano izquierda.
+77 | Girar hacia el sur golpeando mikazuki.
+78 | Girar hacia el norte, erguido, golpeando shomen. KIAI
+79 | Avanzar el pie izquierdo hacia el noroeste golpeando gaeshi chudan izquierdo.
+80 | Avanzar el pie derecho golpeando yokomen derecho.
+81 | Avanzar el pie izquierdo en kake dachi y golpear gyaku yokomen.
+82 | Golpear yokomen.
+83 | Trazar un círculo con el jo en kake dachi.
+84 | Girar hacia el norte en zenkutsu y trazar un círculo con el jo.
+85 | Armar el jo.
+86 | Estocada jodan.
+87 | Golpear contra el suelo.
+88 | Estocada jodan.
+89 | Armar el jo.
+90 | Avanzar el pie izquierdo con estocada jodan.
+91 | Armar el jo.
+92 | Avanzar el pie derecho en zenkutsu con estocada jodan.
+93 | Golpear gyaku yokomen en kake dachi.
+94 | Avanzar el pie derecho en zenkutsu y golpear yokomen.
+95 | Armar el jo levantando el pie derecho.
+96 | Apoyar el pie en kake dachi con estocada jodan.
+97 | Retrasar el pie derecho en kiba dachi y golpear gaeshi gedan izquierdo.
+98 | Saltar levantando el jo por encima de la cabeza.
+99 | Caer en kiba dachi golpeando yoko gaeshi gedan izquierdo. KIAI
+100 | Estocada jodan en kake dachi mirando al sur.
+101 | Dar media vuelta hacia la izquierda.
+102 | Golpear ushiro tsuki chudan.
+103 | Girar hacia el norte y golpear en «8».
+104 | Segundo golpe en «8».
+105 | Tercer golpe en «8».
+106 | Golpear con la rodilla izquierda contra la mano izquierda.
+107 | Apoyar el pie izquierdo y dar mae geri chudan derecho.
+108 | Apoyar el pie derecho en kiba dachi mirando al este y tomar el otro extremo del jo con la mano izquierda.
+109 | Voltear el jo tres vueltas por encima de la cabeza y golpear gyaku yokomen.
+110 | Golpear yoko gedan. KIAI
+111 | Avanzar el pie derecho mirando al norte, erguido, golpeando shomen.
+Fin | Fin.
+@bunkai noburi-sho
+>Aplicaciones de las técnicas del kata contra uno o varios adversarios.
+1 | De pie frente al adversario, con el jo plantado en el suelo.
+2 | Lanzar arena a los ojos del adversario.
+3 | Encadenar golpeando gyaku yokomen.
+4 | Golpear yoko gedan.
+6 | Un adversario situado al lado va a golpear shomen: golpear a la vez yoko geri chudan y gaeshi jodan.
+7 | Ante un golpe lateral a la rodilla, levantar la rodilla adelantada para evitarlo.
+8 | Responder golpeando gyaku tsuki jodan.
+9 | Un adversario va a golpear shomen: golpear tate gaeshi gedan.
+10 | Encadenar shomen.
+12 | Estocada jodan.
+14 | Avanzar y repetir la estocada jodan.
+16 | Avanzar y repetir la estocada.
+17 | Empezar a golpear en círculo.
+19 | Seguir golpeando en círculo.
+21 | Encadenar con una estocada jodan.
+23 | Dar media vuelta.
+24 | Golpear ushiro chudan.
+25 | El adversario va a golpear shomen: golpear su muñeca.
+26 | Encadenar con una estocada jodan.
+27 | Golpear shomen.
+29 | Encadenar con una estocada jodan.
+31 | Dar media vuelta.
+32 | Golpear ushiro gedan.
+33 | Golpe en «8» para parar un ataque lateral.
+34 | Seguir el golpe en «8» para parar otro ataque.
+35 | Seguir en «8» para parar un nuevo ataque.
+48 | Ante un ataque gedan, parar tate uke gedan.
+49 | Golpear shomen; el adversario para.
+51 | Encadenar golpeando tate gaeshi gedan; el adversario para.
+52 | Golpear de nuevo shomen.
+54 | Encadenar gaeshi jodan.
+55 | Encadenar yokomen.
+57 | Estocada jodan.
+58 | Golpear la cabeza con un golpe de muñeca.
+59 | Ante una amenaza por detrás, girarse armando el jo.
+60 | Golpear ushiro tsuki chudan.
+62 | Ante otra amenaza, golpear gaeshi jodan.
+63 | Encadenar otro gaeshi jodan.
+64 | Ante una amenaza por detrás, girarse golpeando gyaku yokomen.
+65 | Ante un ataque lateral, parar con el jo en una mano.
+66 | Sin dejar de voltear el jo sobre la cabeza, atrapar el arma del adversario.
+67 | Golpear mawashi jodan.
+69 | Estocada jodan.
+70 | Dar media vuelta.
+71 | Golpear ushiro tsuki chudan.
+72 | Golpe en «8» para parar un ataque lateral.
+73 | Seguir el golpe en «8» para parar otro ataque.
+74 | Seguir en «8» para parar un nuevo ataque.
+76 | Agarrar la cabeza del adversario y darle un rodillazo.
+77 | Golpear mikazuki hacia atrás.
+78 | Golpear shomen.
+79 | Golpear gaeshi.
+80 | Golpear yokomen.
+81 | Encadenar gyaku yokomen.
+82 | Encadenar yokomen.
+83 | Golpear en círculo.
+84 | Retroceder golpeando en círculo, aquí gedan.
+85 | Continuar el círculo con el jo y golpear a la cabeza con un golpe de muñeca.
+86 | Estocada jodan.
+87 | Golpear al adversario en el pie.
+88 | Estocada jodan.
+90 | Avanzar y repetir la estocada jodan.
+92 | Avanzar con estocada jodan.
+93 | Golpear gyaku yokomen.
+94 | Avanzar y golpear yokomen.
+96 | Avanzar con estocada jodan.
+97 | Avanzar y golpear yoko gaeshi gedan.
+98 | Saltar para evitar el ataque del adversario.
+99 | Caer golpeando yoko gaeshi gedan.
+100 | Girarse a la derecha con estocada jodan.
+101 | Dar media vuelta.
+102 | Golpear ushiro tsuki chudan.
+103 | Golpe en «8» para parar un ataque lateral.
+104 | Seguir el golpe en «8» para parar otro ataque.
+105 | Seguir en «8» para parar un nuevo ataque.
+106 | Agarrar la cabeza del adversario con la mano izquierda y darle un rodillazo.
+107 | Golpear mae geri chudan.
+108 | Apoyar el pie y tomar el jo por arriba con la mano izquierda.
+109 | Golpear gyaku yokomen.
+110 | Encadenar yoko gedan.
+111 | Golpear shomen. Fin.
