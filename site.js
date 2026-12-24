@@ -39,7 +39,8 @@ window.SITE={
     const S=[['karate','空手','Karate','El arte, el dojo, el léxico, los grados y las escuelas.','13 capítulos'],
       ['kihon','基本','Kihon','Saludo, posiciones, defensas, ataques y kumite.',tec+' capítulos'],
       ['kata','型','Kata','Movimiento a movimiento, con reproductor y bunkai.',I.katas.length+' katas'],
-      ['kobudo','古武道','Kobudo','Técnica y katas de las armas tradicionales.',(I.kobudo||[]).length+' katas']];
+      ['kobudo','古武道','Kobudo','Técnica y katas de las armas tradicionales.',(I.kobudo||[]).length+' katas'],
+      ['internas','内家','Artes internas','Chikong y taichi, movimiento a movimiento.',(I.internas||[]).length+' formas']];
     const pick=I.katas.filter(k=>k.thumb).slice(0,12);
     return `<div class="home-hero"><span class="ghost" lang="ja" aria-hidden="true">少林寺流</span>
       <p class="over">Butoku-kai · Okinawa</p><h1>Shorinji-Ryu</h1>
@@ -61,6 +62,11 @@ window.SITE={
         `<div class="kx-filter"><input id="kf" type="search" placeholder="Filtrar katas…" aria-label="Filtrar katas" autocomplete="off"><span id="kfn" aria-live="polite">${I.katas.length} katas</span></div>`+
         Object.keys(BR).map(b=>`<section class="kbranch"><h2 class="kx-group"><i lang="ja">${BRK[b]||''}</i>${BR[b].name}</h2><p class="sub">${BR[b].d}</p><div class="kgal">${by(b).map(k=>kataCard(k,`${k.n} mov.${k.nb?' · bunkai':''}`)).join('')}</div></section>`).join('');
     }
+    if(id==='internas'){
+      const L=I.internas||[],NOM={chikong:['氣功','Chikong'],taichi:['太極','Taichi']};
+      return hero('内家','Chikong y taichi','Artes internas','El trabajo de la energía y la respiración, movimiento a movimiento.')+
+        [...new Set(L.map(k=>k.art+'|'+k.group))].map(x=>{const [a,g]=x.split('|');return `<h2 class="kx-group"><i lang="ja">${NOM[a][0]}</i>${NOM[a][1]} · ${g.toLowerCase()}</h2><div class="kgal">${L.filter(k=>k.art===a&&k.group===g).map(k=>kataCard(k,k.n+' mov.')).join('')}</div>`}).join('');
+    }
     const K=I.kobudo||[],arms=[...new Set(K.map(k=>k.weapon))];
     return hero('古武道','Armas de Okinawa y Japón','Kobudo','Las armas tradicionales: técnica y katas en el orden del programa de grados.')+
       `<h2 class="kx-group">Bo · técnica</h2>${tiles(chs('kob'))}`+
@@ -77,7 +83,7 @@ window.SITE={
   /* cabecera de la página de un kata: envuelve lo ya pintado */
   kataHero(main,meta){
     const head=h('header','kx-hero kata-hero');
-    const ghost=meta.weapon?arm(meta.weapon)[0]:BRK[meta.branch]||'型';
+    const ghost=meta.art?(meta.art==='taichi'?'太':'氣'):meta.weapon?arm(meta.weapon)[0]:BRK[meta.branch]||'型';
     head.innerHTML=`<span class="kx-ghost" lang="ja" aria-hidden="true">${ghost}</span>`;
     const parts=['.eyebrow','h1','.intro','.more','.chips'].map(s=>main.querySelector(':scope>'+s)).filter(Boolean);
     main.prepend(head);head.append(...parts);

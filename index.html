@@ -224,6 +224,7 @@ figure.chart img{max-width:100%;height:auto;display:block;margin:0 auto}
       <button class="mi" data-menu="kihon" aria-expanded="false" aria-controls="dd">Kihon <span class="car">▾</span></button>
       <button class="mi" data-menu="kata" aria-expanded="false" aria-controls="dd">Kata <span class="car">▾</span></button>
       <button class="mi" data-menu="kobudo" aria-expanded="false" aria-controls="dd">Kobudo <span class="car">▾</span></button>
+      <button class="mi" data-menu="internas" aria-expanded="false" aria-controls="dd"><span>Artes internas</span> <span class="car">▾</span></button>
     </nav>
     <span class="spacer"></span>
     <div class="searchbox" role="search">
@@ -267,9 +268,16 @@ const KOB=()=>IDX.kobudo||[];
 const KOBCH=()=>IDX.chapters.filter(c=>c.group==='kob');
 const KOBB={kyu:'Katas de kyu',dan:'Katas de dan'};
 const kobIn=(g,w='bo')=>KOB().filter(k=>k.weapon===w&&(g==='kyu')===/kyu/.test(k.grade));
-const allKatas=()=>IDX.katas.concat(KOB());
+/* Artes internas: formas de chikong y taichi en IDX.internas */
+const INT=()=>IDX.internas||[];
+const ARTS={chikong:'Chikong',taichi:'Taichi'};
+const intArts=()=>[...new Set(INT().map(k=>k.art))];
+const intGroups=a=>[...new Set(INT().filter(k=>k.art===a).map(k=>k.group))];
+const intLi=(a,g,hk)=>INT().filter(k=>k.art===a&&k.group===g).map(k=>`<li><a href="#k-${k.slug}"${hk===k.slug?' aria-current="page"':''}>${esc(k.name)}<span class="c">${k.n}</span></a></li>`).join('');
+const allKatas=()=>IDX.katas.concat(KOB(),INT());
 const isKob=k=>!!k&&!!k.weapon;
-const famName=k=>isKob(k)?'Kobudo · '+k.weapon[0].toUpperCase()+k.weapon.slice(1):(BR[k.branch]||{name:''}).name;
+const isInt=k=>!!k&&!!k.art;
+const famName=k=>isInt(k)?'Artes internas · '+ARTS[k.art]:isKob(k)?'Kobudo · '+k.weapon[0].toUpperCase()+k.weapon.slice(1):(BR[k.branch]||{name:''}).name;
 const REF=()=>IDX.chapters.filter(c=>['lexico','grados','normativa-rfek','escuelas'].includes(c.id));
 const TEO=()=>IDX.chapters.filter(c=>c.group==='gen'&&!['lexico','grados','normativa-rfek'].includes(c.id));
 const inBranch=b=>IDX.katas.filter(k=>k.branch===b).sort((x,y)=>x.name.localeCompare(y.name,'es'));
@@ -286,14 +294,14 @@ function closeAll(){
   closeDrawer();
 }
 const BRS=['shorin','tomari','naha'];
-const HUBS=['karate','kihon','kata','kobudo'];
+const HUBS=['karate','kihon','kata','kobudo','internas'];
 const otherArms=()=>[...new Set(KOB().map(k=>k.weapon))].filter(w=>w!=='bo');
 const armLi=(w,hk)=>KOB().filter(k=>k.weapon===w).map(k=>`<li><a href="#k-${k.slug}"${hk===k.slug?' aria-current="page"':''}>${esc(k.name)}<span class="c">${esc(k.grade)}</span></a></li>`).join('');
 const chLi=(l,hc)=>l.map(c=>`<li><a href="#t-${c.id}"${hc===c.id?' aria-current="page"':''}>${esc(c.title)}</a></li>`).join('');
 const kaLi=(b,hk)=>inBranch(b).map(k=>`<li><a href="#k-${k.slug}"${hk===k.slug?' aria-current="page"':''}>${esc(k.name)}<span class="c">${k.n}</span></a></li>`).join('');
 function markNav(){
   const hk=hereKata(), hc=hereCh();
-  const sec=hk?(isKob(KOB().find(k=>k.slug===hk))?'kobudo':'kata'):hc?(KIHON().some(c=>c.id===hc)?'kihon':KOBCH().some(c=>c.id===hc)?'kobudo':'karate'):HUBS.includes(cur_())?cur_():null;
+  const sec=hk?(INT().some(k=>k.slug===hk)?'internas':isKob(KOB().find(k=>k.slug===hk))?'kobudo':'kata'):hc?(KIHON().some(c=>c.id===hc)?'kihon':KOBCH().some(c=>c.id===hc)?'kobudo':'karate'):HUBS.includes(cur_())?cur_():null;
   document.querySelectorAll('.mi').forEach(b=>b.classList.toggle('here',b.dataset.menu===sec));
 }
 function showMenu(id){
@@ -309,6 +317,8 @@ function showMenu(id){
     h=`<div class="pin"><h3><a href="#kobudo">Kobudo →</a></h3><p class="d">Las armas tradicionales: técnica y ${KOB().length} katas en el orden del programa de grados.</p>
     <div class="cols"><div><h4>Bo · técnica</h4><ul class="links">${chLi(KOBCH(),hc)}</ul></div><div><h4>${KOBB.kyu}</h4><ul class="links">${kl('kyu')}</ul></div><div><h4>${KOBB.dan}</h4><ul class="links">${kl('dan')}</ul></div>${otherArms().map(w=>`<div><h4>${SITE.arm(w)[1]}</h4><ul class="links">${armLi(w,hk)}</ul></div>`).join('')}</div></div>`;
   }
+  else if(id==='internas')h=`<div class="pin"><h3><a href="#internas">Artes internas →</a></h3><p class="d">Chikong y taichi, movimiento a movimiento.</p>
+    <div class="cols">${intArts().map(a=>intGroups(a).map(g=>`<div><h4>${ARTS[a]} · ${g.toLowerCase()}</h4><ul class="links">${intLi(a,g,hk)}</ul></div>`).join('')).join('')}</div></div>`;
   else h=`<div class="pin"><h3><a href="#kata">Kata →</a></h3><p class="d">${IDX.katas.length} katas agrupados por escuela.</p>
     <div class="cols">${BRS.map(b=>`<div><h4>${BR[b].name} · ${inBranch(b).length}</h4><ul class="links">${kaLi(b,hk)}</ul></div>`).join('')}</div></div>`;
   $('dd').innerHTML=h; $('dd').hidden=false;
@@ -328,7 +338,8 @@ function drawerHTML(){
    ${od(cur_()==='karate'||inL(TEO())||inL(REF()),'Karate',`${all('karate','Todo Karate')}<h4>Teoría y espíritu</h4>${ul(chLi(TEO(),hc))}<h4>Vocabulario y referencia</h4>${ul(chLi(REF(),hc))}`)}
    ${od(cur_()==='kihon'||inL(KIHON()),'Kihon',all('kihon','Todo Kihon')+ul(chLi(KIHON(),hc)))}
    ${od(cur_()==='kata'||!!hkk,'Kata',all('kata','Galería de katas')+BRS.map(b=>od(hkk&&hkk.branch===b,`${BR[b].name} <span class="c">${inBranch(b).length}</span>`,ul(kaLi(b,hk)))).join(''))}
-   ${od(cur_()==='kobudo'||!!hkb||inL(KOBCH()),'Kobudo',`${all('kobudo','Todo Kobudo')}<h4>Bo · técnica</h4>${ul(chLi(KOBCH(),hc))}<h4>Bo · ${KOBB.kyu.toLowerCase()}</h4>${ul(kbLi('kyu'))}<h4>Bo · ${KOBB.dan.toLowerCase()}</h4>${ul(kbLi('dan'))}${otherArms().map(w=>`<h4>${SITE.arm(w)[1]}</h4>${ul(armLi(w,hk))}`).join('')}`)}`;
+   ${od(cur_()==='kobudo'||!!hkb||inL(KOBCH()),'Kobudo',`${all('kobudo','Todo Kobudo')}<h4>Bo · técnica</h4>${ul(chLi(KOBCH(),hc))}<h4>Bo · ${KOBB.kyu.toLowerCase()}</h4>${ul(kbLi('kyu'))}<h4>Bo · ${KOBB.dan.toLowerCase()}</h4>${ul(kbLi('dan'))}${otherArms().map(w=>`<h4>${SITE.arm(w)[1]}</h4>${ul(armLi(w,hk))}`).join('')}`)}
+   ${INT().length?od(cur_()==='internas'||INT().some(k=>k.slug===hk),'Artes internas',all('internas','Todas las artes internas')+intArts().map(a=>intGroups(a).map(g=>`<h4>${ARTS[a]} · ${g.toLowerCase()}</h4>${ul(intLi(a,g,hk))}`).join('')).join('')):''}`;
 }
 function openDrawer(){
   closeAll(); $('drawer').innerHTML=drawerHTML(); $('drawer').hidden=false; $('scrim').hidden=false;
@@ -370,7 +381,7 @@ function runSearch(){
   const all=s=>toks.every(t=>s.includes(t));
   closeDrawer(); if(openMenu){openMenu=null;$('dd').hidden=true;document.querySelectorAll('.mi').forEach(b=>b.setAttribute('aria-expanded','false'))}
   let h='';
-  const ks=allKatas().filter(k=>all(norm(k.name))||(isKob(k)&&all(norm(k.name+' '+k.weapon+' kobudo')))).slice(0,10);
+  const ks=allKatas().filter(k=>all(norm(k.name))||(isKob(k)&&all(norm(k.name+' '+k.weapon+' kobudo')))||(isInt(k)&&all(norm(k.name+' '+k.art+' artes internas')))).slice(0,10);
   if(ks.length)h+=`<div class="res-sec"><h4>Katas</h4>${ks.map(k=>`<a href="#k-${k.slug}"><b class="k">${hl(k.name,toks)}</b><small>${famName(k)} · ${k.n} movimientos${k.nb?' · con bunkai':''}</small></a>`).join('')}</div>`;
   const cs=IDX.chapters.filter(c=>all(norm(c.title))).slice(0,8);
   if(cs.length)h+=`<div class="res-sec"><h4>Capítulos</h4>${cs.map(c=>`<a href="#t-${c.id}">${hl(c.title,toks)}</a>`).join('')}</div>`;
@@ -422,14 +433,14 @@ async function kataView(slug,mode,label){
   const wide=MODE==='bunkai';
   const nb=k.bunkai.length;
   const meta=allKatas().find(x=>x.slug===slug)||{};
-  const kob=isKob(meta), noimg=!S.some(s=>s.img);
+  const kob=isKob(meta), intn=isInt(meta), noimg=!S.some(s=>s.img);
   const brn={name:famName(meta)};
-  const chips=[`<a href="#inicio" onclick="event.preventDefault();showMenu('${kob?'kobudo':'kata'}')">${brn.name}</a>`,`${k.n??k.steps.filter(s=>s.l!=='Fin').length} movimientos`,nb?`${nb} ${kob?'pasos':'fotos'} de bunkai`:'sin bunkai'];
+  const chips=[`<a href="#inicio" onclick="event.preventDefault();showMenu('${intn?'internas':kob?'kobudo':'kata'}')">${brn.name}</a>`,`${k.n??k.steps.filter(s=>s.l!=='Fin').length} movimientos`,nb?`${nb} ${kob?'pasos':'fotos'} de bunkai`:intn?'':'sin bunkai'].filter(Boolean);
   if(kob)chips.push(esc(meta.grade));
   $('main').innerHTML=`<div class="eyebrow">${esc(k.eyebrow)}</div><h1>${esc(k.name)}</h1>
    ${k.intro?`<div class="intro" id="intro">${k.intro}</div><button class="more" id="more" hidden>Leer más</button>`:''}
    <div class="chips">${chips.map(c=>`<span class="chip">${c}</span>`).join('')}</div>
-   <div class="tabs" role="tablist"><a href="#k-${slug}" ${MODE==='kata'?'aria-current="page"':''}>Kata</a>${nb?`<a href="#b-${slug}" ${MODE==='bunkai'?'aria-current="page"':''}>Bunkai</a>`:''}</div>
+   <div class="tabs" role="tablist"${intn?' hidden':''}><a href="#k-${slug}" ${MODE==='kata'?'aria-current="page"':''}>Kata</a>${nb?`<a href="#b-${slug}" ${MODE==='bunkai'?'aria-current="page"':''}>Bunkai</a>`:''}</div>
    <section class="player${wide?' wide':''}${noimg?' noimg':''}" aria-label="Reproductor">
      <div class="stage" id="stage"><img id="imgA" alt=""><img id="imgB" alt="" style="opacity:0"><span class="dir" id="dir" hidden></span></div>
      <div class="info">${noimg?'<span class="dir inline" id="dir2" hidden></span>':''}<div class="num" id="num"></div><p class="cap" id="cap" aria-live="polite"></p>
@@ -443,7 +454,7 @@ async function kataView(slug,mode,label){
   const intro=$('intro');
   if(intro&&intro.scrollHeight>220){intro.classList.add('clamped');$('more').hidden=false;$('more').onclick=()=>{intro.classList.remove('clamped');$('more').hidden=true}}
   front='imgA'; go(0);
-  const sib=kob?KOB().filter(x=>x.weapon===meta.weapon):inBranch(meta.branch), si=sib.findIndex(x=>x.slug===slug);
+  const sib=intn?INT().filter(x=>x.art===meta.art):kob?KOB().filter(x=>x.weapon===meta.weapon):inBranch(meta.branch), si=sib.findIndex(x=>x.slug===slug);
   if(sib.length>1){
     const pv=sib[si-1], nx=sib[si+1];
     $('main').insertAdjacentHTML('beforeend',`<div class="pager"><span>${pv?`← <a href="#k-${pv.slug}">${esc(pv.name)}</a>`:''}</span><span style="color:var(--muted)">${brn.name}</span><span>${nx?`<a href="#k-${nx.slug}">${esc(nx.name)}</a> →`:''}</span></div>`);
