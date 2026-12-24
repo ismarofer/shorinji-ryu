@@ -1,0 +1,80 @@
+@kata sekiun | Sekiun no tan bo
+>Kata superior de tan bo, con giros hacia los cuatro puntos cardinales, pinchazos y la patada <em>mikazuki</em>.
+Inicio | Anunciar: SEKIUN NO TAN BO.
+· | Yoi.
+· | Salida.
+1 | Parar soto uke jodan derecho levantando el pie derecho.
+2 | Apoyar el pie derecho en kake dachi y pinchar jodan derecho.
+3 | Girar hacia el sur y parar morote uke jodan derecho.
+4 | Golpear shomen derecho.
+5 | Avanzar el pie izquierdo y parar gyaku soto uke chudan derecho.
+6 | En el sitio, golpear de revés jodan derecho, con la mano izquierda contra la muñeca derecha.
+5 | Vista de frente del movimiento 5.
+6 | Vista de frente del movimiento 6.
+7 | Morote uke jodan.
+8 | Armar el bastón.
+9 | Golpear shomen.
+10 | Hacia el este: parar morote uke jodan.
+11 | Armar el bastón.
+12 | Golpear shomen.
+13 | Parar gyaku soto uke chudan.
+14 | Avanzar el pie izquierdo en kake dachi y golpear de revés jodan.
+15 | Morote uke jodan.
+16 | Armar el bastón.
+17 | Golpear shomen.
+18 | Avanzar el pie izquierdo en kake dachi y pinchar de revés jodan.
+19 | Avanzar el pie derecho y pinchar jodan.
+20 | De cara al noroeste, parar soto uke chudan.
+21 | Girar hacia el noreste y parar soto uke chudan.
+22 | Girar hacia el noroeste y parar soto uke chudan.
+23 | Avanzar el pie izquierdo en kake dachi y golpear de revés hacia arriba.
+24 | Retrasar el pie izquierdo y parar morote uke jodan.
+25 | Poner la rodilla izquierda en tierra y golpear yoko gedan.
+26 | Retrasar el pie derecho parando teisho uke gedan izquierdo.
+27 | Avanzar el pie derecho y pinchar al frente.
+28 | En el sitio, subir el bastón.
+29 | Poner la mano izquierda sobre la muñeca derecha y desviar hacia la izquierda.
+30 | En el sitio, desviar hacia la derecha. Las secuencias 29 y 30 se hacen 3 veces.
+31 | Retrasar el pie derecho llevando lentamente el bastón hacia atrás contra la mano izquierda.
+32 | Armar el bastón a la izquierda.
+33 | Golpear hacia atrás con el pie derecho en mikazuki sobre la mano izquierda.
+34 | Dar una vuelta completa y golpear de revés jodan.
+35 | Retrasar el pie derecho parando morote uke jodan.
+36 | En el sitio, golpear gyaku shomen.
+37 | Avanzar el pie derecho armando el bastón.
+38 | Golpear shomen.
+39 | Ponerse de pie y subir el bastón por encima de la cabeza en morote uke jodan.
+40 | Volver a yoi. Fin.
+
+@bunkai sekiun
+>Aplicación por parejas de las técnicas del kata. A y B van armados con tan bo.
+1 | Ante un ataque lateral jodan: parar soto uke jodan levantando el pie adelantado.
+2 | Responder pinchando jodan mientras se controla el tan bo del adversario.
+3 | Ante un ataque shomen: parar age uke jodan.
+4 (sigue) | (Movimiento intermedio) Desviar lateralmente el arma del adversario hacia un lado.
+4 (sigue) | Golpear shomen controlando el brazo armado del adversario.
+5 | Ante un ataque lateral chudan: parar soto uke chudan.
+6 | Responder golpeando de revés jodan derecho y controlando el brazo armado del adversario.
+13 | Ante un ataque lateral chudan: parar gyaku soto uke chudan.
+14 | Responder golpeando de revés jodan y controlando el brazo armado del adversario.
+15 | Ante un ataque shomen: parar age uke jodan.
+17 | Responder golpeando shomen.
+18 | Si el adversario para el golpe anterior, encadenar con un pinchazo a los ojos.
+19 | El adversario retrocede para evitar el ataque anterior: avanzar pinchando a los ojos.
+20 | Ante un ataque lateral chudan: parar soto uke chudan.
+21 | El adversario encadena un revés avanzando un paso: retroceder un paso parando soto uke chudan.
+22 | El adversario encadena otro golpe lateral chudan avanzando un paso: parar soto uke chudan retrocediendo un paso.
+23 | Coger el arma del adversario mientras se le golpea entre las piernas.
+24 | El adversario retira su arma y avanza un paso golpeando shomen: retroceder un paso parando age uke jodan.
+25 | Responder golpeando gedan, con la rodilla izquierda en tierra.
+26 (sigue) | Al levantarse, el adversario consigue agarrar el arma:
+26 | El adversario avanza un paso para desarmar: retroceder un paso golpeando shuto en su muñeca mientras se retira el tan bo.
+27 | El adversario retrocede un paso: avanzar un paso pinchando entre sus piernas.
+29 | Ante un pinchazo chudan: desviar el golpe a la izquierda.
+30 | El adversario retira su arma y vuelve a pinchar chudan: desviar el golpe a la derecha.
+31 | El adversario agarra nuestro tan bo: tirar de él hacia atrás mientras se le agarra la muñeca.
+32 | Desarmar haciendo palanca sobre la mano del adversario.
+33 | Golpear mikazuki derecho en el codo del adversario.
+34 | Dar una vuelta completa y golpear de revés jodan derecho.
+35 | El adversario golpea shomen: retroceder un paso parando age uke jodan.
+36 | Responder golpeando a la cabeza. Fin.
