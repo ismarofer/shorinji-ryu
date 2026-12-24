@@ -1,0 +1,92 @@
+@kata shodan | Shodan no jo
+>Primer kata de jo. Trabaja los golpes <em>yokomen</em> y <em>shomen</em> y las paradas a dos manos (<em>morote uke</em>). Se estudia con Nidan no jo en un bunkai por parejas.
+Inicio | Anunciar «Shodan no jo».
+Inicio b | Poner el jo en horizontal.
+Kamae | Kamae.
+1 | Avanzar el pie izquierdo en kake dachi y golpear yokomen.
+2 | Avanzar el pie derecho y golpear gyaku yokomen.
+3a | Avanzar el pie derecho levantando el jo por encima de la cabeza.
+3b | Avanzar el pie derecho golpeando shomen.
+4 | Retrasar el pie derecho y parar gyaku tate uke chudan.
+5 | Sin moverse, parar morote uke gedan.
+6 | Sin moverse, parar morote uke jodan.
+7 | Avanzar el pie derecho y golpear gyaku soto gaeshi chudan izquierdo.
+8 | Retrasar el pie derecho y parar morote uke jodan.
+9 | Sin moverse, parar morote uke gedan.
+10 | Avanzar el pie derecho y golpear yoko uchi chudan.
+11 | El jo queda desviado lateralmente hacia la izquierda.
+12 | Retrasar el pie derecho desviando lateralmente una estocada.
+13 | Avanzar el pie derecho y golpear yokomen.
+14 | Hasso kamae.
+15 | Avanzar el pie derecho y golpear yokomen.
+16 | Levantar el pie derecho y parar harai uke gedan.
+17 | Apoyar el pie derecho delante y golpear yokomen.
+18 | Retrasar el pie derecho y parar gaeshi uke jodan.
+19 | Kamae.
+20 | Avanzar el pie derecho y golpear shomen. KIAI
+21 | Retroceder tres pasos cortos.
+Fin a | Volver a musubi dachi poniendo el jo en horizontal.
+Fin | Fin.
+@kata nidan | Nidan no jo
+>Segundo kata de jo. Responde movimiento a movimiento a Shodan no jo: lo que en uno es ataque, en el otro es defensa.
+Inicio | Anunciar «Nidan no jo».
+Inicio b | Poner el jo en horizontal.
+Kamae | Kamae.
+1 | Parar soto uke jodan retrasando el pie derecho.
+2 | Retrasar el pie izquierdo y parar uchi uke jodan.
+3 | Avanzar el pie izquierdo y parar sukui uke jodan.
+4 | Avanzar el pie derecho y golpear gyaku yokomen.
+5 | Sin moverse, golpear tate uchi gedan.
+6 | Sin moverse, golpear shomen.
+7 | Parar tate uke chudan retirando ligeramente el cuerpo.
+8 | Golpear shomen.
+9 | Sin moverse, golpear tate gaeshi gedan.
+10 | Parar tate uke chudan retirando ligeramente el cuerpo.
+11 | Retrasar el pie derecho enrollando el jo del adversario y desviarlo a la derecha.
+12 | Avanzar el pie derecho dando una estocada jodan.
+13 | Retroceder dos pasos cortos y parar soto uke jodan.
+14 | Kamae.
+15 | Avanzar el pie derecho y golpear yokomen.
+16 | Sin moverse, golpear gyaku ura uchi gedan.
+17 | Parar soto uke jodan con un ligero retroceso del cuerpo.
+18 | Avanzar el pie izquierdo y dar una estocada jodan.
+19 | Kamae.
+20 | Parar morote uke jodan.
+21 | Golpear lateralmente el jo del adversario.
+22 | Armar el jo para la estocada.
+23 | Estocada jodan. KIAI
+24 | Retroceder tres pasos cortos.
+25 | Poner el jo en horizontal.
+Fin | Fin.
+@bunkai shodan nidan
+>Por parejas: A, a la derecha, hace Shodan no jo y B, a la izquierda, Nidan no jo.
+Inicio | Los dos, frente a frente.
+Saludo | Se saludan.
+Espera | Vuelven a la posición de espera.
+Kamae | Se ponen en guardia.
+1 | A avanza el pie derecho golpeando yokomen. B retrasa el derecho y para soto uke chudan.
+2 | A avanza el pie izquierdo golpeando gyaku yokomen. B retrasa el izquierdo y para uchi uke.
+3 | A avanza el pie derecho golpeando shomen. B avanza el izquierdo y para sukui uke jodan.
+4 | B avanza el pie derecho golpeando gyaku yoko chudan. A retrasa el derecho y para gyaku tate uke.
+5 | B golpea tate uchi gedan. A para morote uke gedan.
+6 | B golpea shomen. A para morote uke jodan.
+7 | A avanza el pie derecho golpeando gyaku soto gaeshi chudan. B para tate uke chudan.
+8 | B golpea shomen avanzando el pie derecho. A retrasa el derecho y para morote uke jodan.
+9 | B golpea gyaku tate gaeshi gedan. A para morote uke gedan.
+10 | A avanza el pie derecho golpeando yoko chudan. B para tate uke chudan.
+11 | B retrasa el pie derecho en kake dachi y desvía el jo de A a la derecha con uchi uke.
+12 | B avanza el pie derecho con estocada jodan. A retrasa el derecho y desvía el ataque a la derecha.
+13 | A avanza el pie derecho golpeando yokomen. B retrocede dos pasos cortos y para soto uke jodan.
+14 | A se pone en hasso kamae y B en gedan kamae.
+15 | Los dos avanzan el pie derecho golpeando yokomen.
+16 | B golpea gyaku age gaeshi gedan. A para harai uke gedan levantando el pie derecho.
+17 | A apoya el pie derecho y golpea yokomen. B para soto uke jodan.
+18 | B avanza el pie izquierdo en kake dachi con estocada jodan. A retrasa el derecho y para gaeshi uke jodan.
+19 | Kamae.
+20 | A avanza el pie derecho golpeando shomen. B para morote uke jodan.
+21 | B sale de la línea de ataque desviando el jo de A y crea una abertura.
+22 | B arma el jo para la estocada.
+23 | B da una estocada jodan. KIAI
+24 | Los dos recuperan su posición con el jo bajo la axila.
+25 | Se saludan.
+26 | Vuelven a la posición de espera. Fin.

@@ -306,7 +306,7 @@ function showMenu(id){
   else if(id==='kihon')h=`<div class="pin"><h3><a href="#kihon">Kihon →</a></h3><p class="d">Técnica básica: saludo, posiciones, defensas, ataques y kumite básico.</p><ul class="links">${chLi(KIHON(),hc)}</ul></div>`;
   else if(id==='kobudo'){
     const kl=g=>kobIn(g).map(k=>`<li><a href="#k-${k.slug}"${hk===k.slug?' aria-current="page"':''}>${esc(k.name)}<span class="c">${esc(k.grade)}</span></a></li>`).join('');
-    h=`<div class="pin"><h3><a href="#kobudo">Kobudo →</a></h3><p class="d">Las armas tradicionales: técnica y ${KOB().length} katas en el orden del programa de grados. Esta parte aún no tiene dibujos.</p>
+    h=`<div class="pin"><h3><a href="#kobudo">Kobudo →</a></h3><p class="d">Las armas tradicionales: técnica y ${KOB().length} katas en el orden del programa de grados.</p>
     <div class="cols"><div><h4>Bo · técnica</h4><ul class="links">${chLi(KOBCH(),hc)}</ul></div><div><h4>${KOBB.kyu}</h4><ul class="links">${kl('kyu')}</ul></div><div><h4>${KOBB.dan}</h4><ul class="links">${kl('dan')}</ul></div>${otherArms().map(w=>`<div><h4>${SITE.arm(w)[1]}</h4><ul class="links">${armLi(w,hk)}</ul></div>`).join('')}</div></div>`;
   }
   else h=`<div class="pin"><h3><a href="#kata">Kata →</a></h3><p class="d">${IDX.katas.length} katas agrupados por escuela.</p>
@@ -406,7 +406,7 @@ let PENDQ=null;
 
 /* ---------- portada ---------- */
 function home(){
-  $('main').innerHTML=SITE.home(IDX)+`<p class="note">Material de estudio privado basado en los manuales de Jean Chalamon (Butoku-kai Europe); la sección de kobudo sigue su manual de bo (2004) y todavía no tiene dibujos. Los dibujos se generan a partir de las fotografías originales, sin fondo y con las caras borradas; siguen siendo una obra derivada del libro.</p>`;
+  $('main').innerHTML=SITE.home(IDX)+`<p class="note">Material de estudio privado basado en los manuales de Jean Chalamon (Butoku-kai Europe); la sección de kobudo sigue sus manuales de armas. Los dibujos se generan a partir de las fotografías originales, sin fondo y con las caras borradas; siguen siendo una obra derivada del libro.</p>`;
   if(matchMedia('(pointer:fine)').matches)$('hq').focus({preventScroll:true});
   wireSearch($('hq')); $('hres').addEventListener('click',onRes);
 }
