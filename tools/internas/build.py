@@ -61,7 +61,7 @@ def main():
                     for a, z in zip(old['steps'], steps):
                         z['img'] = a['img']
             nums = [int(s['l']) for s in steps if s['l'].isdigit()]
-            n = max(nums) if nums else len(steps)
+            n = max(nums) - min(nums) + 1 if nums else len(steps)   # la numeración puede seguir de una parte a otra
             save(path, {'slug': slug, 'name': f['name'], 'tome': titulo,
                         'eyebrow': f'Artes internas · {titulo} · {i} de {len(formas)}',
                         'intro': ''.join(f'<p>{p}</p>' for p in f['intro']), 'n': n, 'steps': steps, 'bunkai': []})
