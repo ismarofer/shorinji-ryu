@@ -471,7 +471,7 @@ const toPlayer=()=>document.querySelector('.player')?.scrollIntoView({behavior:'
 function go(i){
   if(!S.length)return;
   i=Math.max(0,Math.min(S.length-1,i)); cur=i; const s=S[i];
-  $('num').innerHTML=`<b>${esc(s.l)}</b> / ${S.length}`;
+  $('num').innerHTML=`<b>${esc(s.l)}</b> / ${+S[0].l>1&&+S[S.length-1].l?S[S.length-1].l:S.length}`;
   $('cap').innerHTML=capHTML(s.t,MODE==='kata');
   for(const d of [$('dir'),$('dir2')]){if(!d)continue; d.hidden=!s.d; if(s.d)d.textContent='Mira al '+s.d}
   $('slider').value=i;
